@@ -19,7 +19,7 @@ Sony、Canon、Nikon 不同世代的藍牙配對選單位置不同（例如 Sony
 | Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony ZV-E1 (Sony ZVE1) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
-| Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
+| Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 2.00+；Ver. 1.xx 為［手機連線功能］） |
 | Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
@@ -36,10 +36,10 @@ Sony、Canon、Nikon 不同世代的藍牙配對選單位置不同（例如 Sony
 | Canon | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
 | Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［Camera Connect］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ （另加［Camera Connect］步驟） |
 | Canon | Canon EOS R1 (Canon R1) | 內建 GNSS + BLE | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［Camera Connect］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ （另加［Camera Connect］步驟） |
-| Canon | Canon EOS R5 (Canon R5) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
-| Canon | Canon EOS R6 (Canon R6) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
+| Canon | Canon EOS R5 (Canon R5) | 藍牙 GPS | `MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
+| Canon | Canon EOS R6 (Canon R6) | 藍牙 GPS | `MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
 | Canon | Canon EOS R8 (Canon R8) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
-| Canon | Canon EOS RP (Canon RP) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
+| Canon | Canon EOS RP (Canon RP) | 藍牙 GPS | `MENU → ［設定（扳手）］標籤 → ［無線通訊設定］ → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］` | 設定（扳手）標籤；在 App 中開啟手機 GPS 傳輸 |
 | Canon | Canon EOS R7 (Canon R7) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
 | Canon | Canon EOS R10 (Canon R10) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
 | Canon | Canon EOS R50 (Canon R50) | 藍牙 GPS | `MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |

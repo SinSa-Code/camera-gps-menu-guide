@@ -19,7 +19,7 @@
 | Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony ZV-E1 (Sony ZVE1) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
-| Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
+| Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］（FW 2.00以降・Ver. 1.xxは［スマートフォン接続機能］） |
 | Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony FX3 (ILME-FX3) (Sony FX3) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
@@ -36,10 +36,10 @@
 | Canon | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［Camera Connect］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ （＋［Camera Connect］手順） |
 | Canon | Canon EOS R1 (Canon R1) | 内蔵GNSS + BLE | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［Camera Connect］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ （＋［Camera Connect］手順） |
-| Canon | Canon EOS R5 (Canon R5) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
-| Canon | Canon EOS R6 (Canon R6) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
+| Canon | Canon EOS R5 (Canon R5) | Bluetooth GPS | `MENU → ［無線通信機能］タブ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
+| Canon | Canon EOS R6 (Canon R6) | Bluetooth GPS | `MENU → ［無線通信機能］タブ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R8 (Canon R8) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
-| Canon | Canon EOS RP (Canon RP) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
+| Canon | Canon EOS RP (Canon RP) | Bluetooth GPS | `MENU → ［機能設定（スパナ）］タブ → ［無線通信の設定］ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］` | 機能設定（スパナ）タブ・アプリ側でスマホGPS送信を有効化 |
 | Canon | Canon EOS R7 (Canon R7) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R10 (Canon R10) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R50 (Canon R50) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |

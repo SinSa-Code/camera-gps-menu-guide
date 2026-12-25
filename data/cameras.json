@@ -231,7 +231,7 @@
       ],
       "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
-      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]; FW 2.00+ (Ver. 1.xx: [Smartphone Connect])",
       "officialMenus": {
         "en": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
         "ko": "MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]",
@@ -649,19 +649,19 @@
         "Canon R5"
       ],
       "hasBuiltInGps": false,
-      "menuGeneration": "canon_std",
+      "menuGeneration": "canon_r5_r6",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "officialMenus": {
-        "en": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
-        "ko": "MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",
-        "ja": "MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］",
-        "de": "MENU → [Kommunikationsfunktionen] → [M. Smartphone verb.(Tablet)] → [Gerät für Verbindung hinzufügen] + MENU → [Kommunikationsfunktionen] → [GPS-Geräteeinstellungen] → [GPS-Gerät wählen] → [Smartphone]",
-        "fr": "MENU → [Fonctions de communication] → [Connexion smartphone(tablette)] → [Ajouter périphérique pr connexion] + MENU → [Fonctions de communication] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]",
-        "es": "MENU → [Funciones de comunicación] → [Conectar smartphone (tablet)] → [Añadir dispositivo para conectar] + MENU → [Funciones de comunicación] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]",
-        "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
-        "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
-        "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "en": "MENU → [Wireless features] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+        "ko": "MENU → [무선 기능] 탭 → [Wi-Fi/Bluetooth 연결] → [스마트폰에 접속] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",
+        "ja": "MENU → ［無線通信機能］タブ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］",
+        "de": "MENU → [Wireless-Funktionen] → [WLAN/Bluetooth-Verbindung] → [Mit Smartphone verbinden] → [Gerät für Verbindung hinzufügen] + MENU → [Kommunikationsfunktionen] → [GPS-Geräteeinstellungen] → [GPS-Gerät wählen] → [Smartphone]",
+        "fr": "MENU → [Fonctions sans fil] → [Connexion Wi-Fi/Bluetooth] → [Connexion au smartphone] → [Ajouter périphérique pr connexion] + MENU → [Fonctions de communication] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]",
+        "es": "MENU → [Funciones inalámbricas] → [Conexión Wi-Fi/Bluetooth] → [Conectar con smartphone] → [Añadir dispositivo para conectar] + MENU → [Funciones de comunicación] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]",
+        "it": "MENU → [Funzioni wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
+        "pt": "MENU → [Funcionalidades Sem Fios] → [Conexão Wi-Fi/Bluetooth] → [Conectar ao smartphone] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
+        "zh-hans": "MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
+        "zh-hant": "MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
       }
     },
     {
@@ -672,19 +672,19 @@
         "Canon R6"
       ],
       "hasBuiltInGps": false,
-      "menuGeneration": "canon_std",
+      "menuGeneration": "canon_r5_r6",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "officialMenus": {
-        "en": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
-        "ko": "MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",
-        "ja": "MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］",
-        "de": "MENU → [Kommunikationsfunktionen] → [M. Smartphone verb.(Tablet)] → [Gerät für Verbindung hinzufügen] + MENU → [Kommunikationsfunktionen] → [GPS-Geräteeinstellungen] → [GPS-Gerät wählen] → [Smartphone]",
-        "fr": "MENU → [Fonctions de communication] → [Connexion smartphone(tablette)] → [Ajouter périphérique pr connexion] + MENU → [Fonctions de communication] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]",
-        "es": "MENU → [Funciones de comunicación] → [Conectar smartphone (tablet)] → [Añadir dispositivo para conectar] + MENU → [Funciones de comunicación] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]",
-        "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
-        "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
-        "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "en": "MENU → [Wireless features] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+        "ko": "MENU → [무선 기능] 탭 → [Wi-Fi/Bluetooth 연결] → [스마트폰에 접속] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",
+        "ja": "MENU → ［無線通信機能］タブ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］",
+        "de": "MENU → [Wireless-Funktionen] → [WLAN/Bluetooth-Verbindung] → [Mit Smartphone verbinden] → [Gerät für Verbindung hinzufügen] + MENU → [Kommunikationsfunktionen] → [GPS-Geräteeinstellungen] → [GPS-Gerät wählen] → [Smartphone]",
+        "fr": "MENU → [Fonctions sans fil] → [Connexion Wi-Fi/Bluetooth] → [Connexion au smartphone] → [Ajouter périphérique pr connexion] + MENU → [Fonctions de communication] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]",
+        "es": "MENU → [Funciones inalámbricas] → [Conexión Wi-Fi/Bluetooth] → [Conectar con smartphone] → [Añadir dispositivo para conectar] + MENU → [Funciones de comunicación] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]",
+        "it": "MENU → [Funzioni wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
+        "pt": "MENU → [Funcionalidades Sem Fios] → [Conexão Wi-Fi/Bluetooth] → [Conectar ao smartphone] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
+        "zh-hans": "MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
+        "zh-hant": "MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
       }
     },
     {
@@ -718,19 +718,19 @@
         "Canon RP"
       ],
       "hasBuiltInGps": false,
-      "menuGeneration": "canon_std",
-      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "menuGeneration": "canon_rp",
+      "keyRequirementEn": "Setup (wrench) tab; enable GPS via smartphone in app",
       "officialMenus": {
-        "en": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
-        "ko": "MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",
-        "ja": "MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］",
-        "de": "MENU → [Kommunikationsfunktionen] → [M. Smartphone verb.(Tablet)] → [Gerät für Verbindung hinzufügen] + MENU → [Kommunikationsfunktionen] → [GPS-Geräteeinstellungen] → [GPS-Gerät wählen] → [Smartphone]",
-        "fr": "MENU → [Fonctions de communication] → [Connexion smartphone(tablette)] → [Ajouter périphérique pr connexion] + MENU → [Fonctions de communication] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]",
-        "es": "MENU → [Funciones de comunicación] → [Conectar smartphone (tablet)] → [Añadir dispositivo para conectar] + MENU → [Funciones de comunicación] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]",
-        "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
-        "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
-        "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "en": "MENU → [Set-up (wrench)] → [Wireless communication settings] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone]",
+        "ko": "MENU → [설정(렌치)] 탭 → [무선 통신 설정] → [Wi-Fi/Bluetooth 연결] → [스마트폰에 접속]",
+        "ja": "MENU → ［機能設定（スパナ）］タブ → ［無線通信の設定］ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］",
+        "de": "MENU → [Einstellungen (Schraubenschlüssel)] → [Einstellungen drahtlose Komm.] → [WLAN/Bluetooth-Verbindung] → [Mit Smartphone verbinden]",
+        "fr": "MENU → [Réglages (clé)] → [Paramètres communic. sans fil] → [Connexion Wi-Fi/Bluetooth] → [Connexion au smartphone]",
+        "es": "MENU → [Configuración (llave)] → [Ajustes comunic. inalámbrica] → [Conexión Wi-Fi/Bluetooth] → [Conectar con smartphone]",
+        "it": "MENU → [Impostazioni (chiave)] → [Imp. comunicazione wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone]",
+        "pt": "MENU → [Configuração (chave)] → [Configs. comunicação sem fios] → [Conexão Wi-Fi/Bluetooth] → [Conectar ao smartphone]",
+        "zh-hans": "MENU → ［设置（扳手）］选项卡 → ［无线通信设置］ → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］",
+        "zh-hant": "MENU → ［設定（扳手）］標籤 → ［無線通訊設定］ → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］"
       }
     },
     {
