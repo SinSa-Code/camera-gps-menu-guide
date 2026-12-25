@@ -1,6 +1,6 @@
 # 機種別カメラGPS設定ガイド (日本語)
 
-> 更新日: 2026-12-25 · 46 機種（ソニー・キヤノン・ニコン）公式マニュアル照合済み
+> 更新日: 2026-12-26 · 46 機種（ソニー・キヤノン・ニコン）公式マニュアル照合済み
 > 機械可読 MIT JSON（11言語収録）: [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## 要点まとめ
@@ -43,8 +43,8 @@
 | Canon | Canon EOS R7 (Canon R7) | Bluetooth GPS | `MENU → ［無線通信機能］タブ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］ → ［接続機器の追加］ + MENU → ［無線通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［無線通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R10 (Canon R10) | Bluetooth GPS | `MENU → ［無線通信機能］タブ → ［Wi-Fi/Bluetooth接続］ → ［スマートフォンと接続］ → ［接続機器の追加］ + MENU → ［無線通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［無線通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R50 (Canon R50) | Bluetooth GPS | `MENU → ［無線通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［無線通信機能］タブ → ［GPS設定］ → ［スマホ経由GPS］ → ［する］` | MENU → ［無線通信機能］タブ → ［GPS設定］ → ［スマホ経由GPS］ → ［する］ |
-| Nikon | Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ; ≠ ［リモコン（ML-L7）設定］ |
-| Nikon | Nikon Z9 (Nikon Z 9) | 内蔵GNSS + BLE | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ; ≠ ［リモコン（ML-L7）設定］ |
+| Nikon | Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ |
+| Nikon | Nikon Z9 (Nikon Z 9) | 内蔵GNSS + BLE | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | Bluetooth GPS | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ; ≠ ［リモコン（ML-L7）設定］ |
 | Nikon | Nikon Zf (Nikon Z f) | Bluetooth GPS | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ; ≠ ［リモコン（ML-L7）設定］ |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | Bluetooth GPS | `ネットワークメニュー → ［スマートフォンと接続］ → ［ペアリング（Bluetooth）］ → ［ペアリング開始］ → OK` | ［機内モード］ オフ; ≠ ［リモコン（ML-L7）設定］ |

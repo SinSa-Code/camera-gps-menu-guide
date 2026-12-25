@@ -1,6 +1,6 @@
 # 分机型相机 GPS 设置指南 (简体中文)
 
-> 更新日期: 2026-12-25 · 46 款索尼、佳能、尼康微单 · 核对自官方说明书
+> 更新日期: 2026-12-26 · 46 款索尼、佳能、尼康微单 · 核对自官方说明书
 > 机器可读 MIT JSON（含 11 种语言）: [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## 快速答案
@@ -43,8 +43,8 @@
 | Canon | Canon EOS R7 (Canon R7) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
 | Canon | Canon EOS R10 (Canon R10) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
 | Canon | Canon EOS R50 (Canon R50) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设置］ → ［通过移动设备获取GPS］ → ［启用］` | MENU → ［无线功能］选项卡 → ［GPS设置］ → ［通过移动设备获取GPS］ → ［启用］ |
-| Nikon | Nikon Z8 (Nikon Z 8) | 蓝牙 GPS | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭; ≠ ［无线遥控(ML-L7)选项］ |
-| Nikon | Nikon Z9 (Nikon Z 9) | 内置 GNSS + BLE | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭; ≠ ［无线遥控(ML-L7)选项］ |
+| Nikon | Nikon Z8 (Nikon Z 8) | 蓝牙 GPS | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭 |
+| Nikon | Nikon Z9 (Nikon Z 9) | 内置 GNSS + BLE | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭 |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | 蓝牙 GPS | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭; ≠ ［无线遥控(ML-L7)选项］ |
 | Nikon | Nikon Zf (Nikon Z f) | 蓝牙 GPS | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭; ≠ ［无线遥控(ML-L7)选项］ |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | 蓝牙 GPS | `网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK` | ［飞行模式］ 关闭; ≠ ［无线遥控(ML-L7)选项］ |

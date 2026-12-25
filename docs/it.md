@@ -1,6 +1,6 @@
 # Guide configurazione GPS per fotocamera (Italiano)
 
-> Aggiornato: 2026-12-25 · 46 fotocamere Sony, Canon e Nikon verificate · Manuali ufficiali
+> Aggiornato: 2026-12-26 · 46 fotocamere Sony, Canon e Nikon verificate · Manuali ufficiali
 > JSON MIT leggibile da programma (11 lingue): [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## Risposta rapida
@@ -43,8 +43,8 @@ Ogni generazione Sony, Canon e Nikon colloca l'associazione Bluetooth in un menu
 | Canon | Canon EOS R7 (Canon R7) | GPS Bluetooth | `MENU → [Funzioni wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni wireless] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]` | MENU → [Funzioni wireless] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone] |
 | Canon | Canon EOS R10 (Canon R10) | GPS Bluetooth | `MENU → [Funzioni wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni wireless] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]` | MENU → [Funzioni wireless] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone] |
 | Canon | Canon EOS R50 (Canon R50) | GPS Bluetooth | `MENU → [Funzioni wireless] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni wireless] → [Impostazioni GPS] → [GPS tramite mobile] → [Attiva]` | MENU → [Funzioni wireless] → [Impostazioni GPS] → [GPS tramite mobile] → [Attiva] |
-| Nikon | Nikon Z8 (Nikon Z 8) | GPS Bluetooth | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata; ≠ [Opzioni telecomando wireless (ML-L7)] |
-| Nikon | Nikon Z9 (Nikon Z 9) | GNSS integrato + BLE | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata; ≠ [Opzioni telecomando wireless (ML-L7)] |
+| Nikon | Nikon Z8 (Nikon Z 8) | GPS Bluetooth | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata |
+| Nikon | Nikon Z9 (Nikon Z 9) | GNSS integrato + BLE | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | GPS Bluetooth | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata; ≠ [Opzioni telecomando wireless (ML-L7)] |
 | Nikon | Nikon Zf (Nikon Z f) | GPS Bluetooth | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata; ≠ [Opzioni telecomando wireless (ML-L7)] |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | GPS Bluetooth | `Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK` | [Modalità aereo] Disattivata; ≠ [Opzioni telecomando wireless (ML-L7)] |

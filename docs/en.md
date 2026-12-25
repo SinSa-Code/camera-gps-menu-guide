@@ -1,6 +1,6 @@
 # Camera GPS Setup Guides (English)
 
-> Updated: 2026-12-25 · 46 verified Sony, Canon & Nikon cameras · Official manufacturer Help Guides / Online Manuals
+> Updated: 2026-12-26 · 46 verified Sony, Canon & Nikon cameras · Official manufacturer Help Guides / Online Manuals
 > Machine-readable MIT JSON (all 11 languages): [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## Quick Answer
@@ -43,8 +43,8 @@ Every Sony, Canon, and Nikon generation places Bluetooth smartphone pairing in a
 | Canon | Canon EOS R7 (Canon R7) | Bluetooth GPS | `MENU → [Wireless features] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone] → [Add a device to connect to] + MENU → [Wireless features] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Wireless features] → [GPS device settings] → [Select GPS device] → [Smartphone] |
 | Canon | Canon EOS R10 (Canon R10) | Bluetooth GPS | `MENU → [Wireless features] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone] → [Add a device to connect to] + MENU → [Wireless features] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Wireless features] → [GPS device settings] → [Select GPS device] → [Smartphone] |
 | Canon | Canon EOS R50 (Canon R50) | Bluetooth GPS | `MENU → [Wireless features] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Wireless features] → [GPS settings] → [GPS via mobile] → [Enable]` | MENU → [Wireless features] → [GPS settings] → [GPS via mobile] → [Enable] |
-| Nikon | Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
-| Nikon | Nikon Z9 (Nikon Z 9) | Built-in GNSS + BLE | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
+| Nikon | Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off |
+| Nikon | Nikon Z9 (Nikon Z 9) | Built-in GNSS + BLE | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
 | Nikon | Nikon Zf (Nikon Z f) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |

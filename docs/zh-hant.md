@@ -1,6 +1,6 @@
 # 分機型相機 GPS 設定指南 (繁體中文)
 
-> 更新日期: 2026-12-25 · 46 款 Sony、Canon、Nikon 無反 · 核對自原廠說明書
+> 更新日期: 2026-12-26 · 46 款 Sony、Canon、Nikon 無反 · 核對自原廠說明書
 > 機器可讀 MIT JSON（含 11 種語言）: [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## 快速解答
@@ -43,8 +43,8 @@ Sony、Canon、Nikon 不同世代的藍牙配對選單位置不同（例如 Sony
 | Canon | Canon EOS R7 (Canon R7) | 藍牙 GPS | `MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
 | Canon | Canon EOS R10 (Canon R10) | 藍牙 GPS | `MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］` | MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］ |
 | Canon | Canon EOS R50 (Canon R50) | 藍牙 GPS | `MENU → ［無線功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS設定］ → ［透過行動裝置取得GPS］ → ［啟用］` | MENU → ［無線功能］標籤 → ［GPS設定］ → ［透過行動裝置取得GPS］ → ［啟用］ |
-| Nikon | Nikon Z8 (Nikon Z 8) | 藍牙 GPS | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉; ≠ ［無線遙控器(ML-L7)選項］ |
-| Nikon | Nikon Z9 (Nikon Z 9) | 內建 GNSS + BLE | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉; ≠ ［無線遙控器(ML-L7)選項］ |
+| Nikon | Nikon Z8 (Nikon Z 8) | 藍牙 GPS | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉 |
+| Nikon | Nikon Z9 (Nikon Z 9) | 內建 GNSS + BLE | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉 |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | 藍牙 GPS | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉; ≠ ［無線遙控器(ML-L7)選項］ |
 | Nikon | Nikon Zf (Nikon Z f) | 藍牙 GPS | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉; ≠ ［無線遙控器(ML-L7)選項］ |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | 藍牙 GPS | `網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK` | ［飛行模式］ 關閉; ≠ ［無線遙控器(ML-L7)選項］ |

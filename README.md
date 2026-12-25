@@ -2,10 +2,10 @@
 
 An open, non-commercial reference of **exact official camera menu paths** for real-time Bluetooth GPS geotagging across **46 Sony, Canon, and Nikon mirrorless cameras** in **11 languages** (`en, ko, ja, de, fr, es, it, pt, zh-hans, zh-hant, ru`).
 
-Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/official-menus.json`](data/official-menus.json) is verified directly against official manufacturer manuals ([Sony Help Guide](https://helpguide.sony.net/), [Canon Online Manuals](https://cam.start.canon/), [Nikon Online Manuals](https://onlinemanual.nikonimglib.com/)). Works identically with official apps (`Creators' App`, `Imaging Edge Mobile`, `Camera Connect`, `SnapBridge`), open-source tools like `Alpha GPS`, or custom BLE clients.
+Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/official-menus.json`](data/official-menus.json) is verified directly against official manufacturer manuals ([Sony Help Guide](https://helpguide.sony.net/), [Canon Online Manuals](https://cam.start.canon/), [Nikon Online Manuals](https://onlinemanual.nikonimglib.com/)). *(Note: for post-2022 Sony bodies where Sony does not publish a Russian Help Guide, the `ru` field provides the matching Russian Sony UI convention alongside the official English path.)* Works identically with official apps (`Creators' App`, `Imaging Edge Mobile`, `Camera Connect`, `SnapBridge`), open-source tools like `Alpha GPS`, or custom BLE clients.
 
 - **Machine-readable MIT JSON (46 models × 11 languages):** [`data/cameras.json`](data/cameras.json) · [`data/official-menus.json`](data/official-menus.json)
-- **Last verified:** 2026-12-25
+- **Last verified:** 2026-12-26
 
 ---
 
@@ -80,8 +80,8 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 
 | Model (Common Search Names) | GPS Type | Official Bluetooth GPS Menu Path (EN) | Required Setting / Watch-Out |
 |---|---|---|---|
-| Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
-| Nikon Z9 (Nikon Z 9) | Built-in GNSS + BLE | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
+| Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off |
+| Nikon Z9 (Nikon Z 9) | Built-in GNSS + BLE | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off |
 | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
 | Nikon Zf (Nikon Z f) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |
 | Nikon Z50 II (Nikon Z50II, Z50 2) | Bluetooth GPS | `Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK` | [Airplane mode] Off; ≠ [Wireless remote (ML-L7) options] |

@@ -1,6 +1,6 @@
 # Guías de configuración GPS por cámara (Español)
 
-> Actualizado: 2026-12-25 · 46 cámaras Sony, Canon y Nikon verificadas · Manuales oficiales
+> Actualizado: 2026-12-26 · 46 cámaras Sony, Canon y Nikon verificadas · Manuales oficiales
 > JSON MIT legible por máquina (11 idiomas): [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## Respuesta rápida
@@ -43,8 +43,8 @@ Cada generación de Sony, Canon y Nikon ubica el emparejamiento en un menú dist
 | Canon | Canon EOS R7 (Canon R7) | GPS Bluetooth | `MENU → [Funciones inalámbricas] → [Conexión Wi-Fi/Bluetooth] → [Conectar con smartphone] → [Añadir dispositivo para conectar] + MENU → [Funciones inalámbricas] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]` | MENU → [Funciones inalámbricas] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone] |
 | Canon | Canon EOS R10 (Canon R10) | GPS Bluetooth | `MENU → [Funciones inalámbricas] → [Conexión Wi-Fi/Bluetooth] → [Conectar con smartphone] → [Añadir dispositivo para conectar] + MENU → [Funciones inalámbricas] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone]` | MENU → [Funciones inalámbricas] → [Ajustes de dispositivo GPS] → [Seleccionar GPS] → [Smartphone] |
 | Canon | Canon EOS R50 (Canon R50) | GPS Bluetooth | `MENU → [Funciones inalámbricas] → [Conectar smartphone (tablet)] → [Añadir dispositivo para conectar] + MENU → [Funciones inalámbricas] → [Ajustes de GPS] → [GPS vía móvil] → [Activar]` | MENU → [Funciones inalámbricas] → [Ajustes de GPS] → [GPS vía móvil] → [Activar] |
-| Nikon | Nikon Z8 (Nikon Z 8) | GPS Bluetooth | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado; ≠ [Opc. remoto inalámbrico (ML-L7)] |
-| Nikon | Nikon Z9 (Nikon Z 9) | GNSS integrado + BLE | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado; ≠ [Opc. remoto inalámbrico (ML-L7)] |
+| Nikon | Nikon Z8 (Nikon Z 8) | GPS Bluetooth | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado |
+| Nikon | Nikon Z9 (Nikon Z 9) | GNSS integrado + BLE | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | GPS Bluetooth | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado; ≠ [Opc. remoto inalámbrico (ML-L7)] |
 | Nikon | Nikon Zf (Nikon Z f) | GPS Bluetooth | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado; ≠ [Opc. remoto inalámbrico (ML-L7)] |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | GPS Bluetooth | `Menú de red → [Conectar con dispos. inteligente] → [Emparejamiento (Bluetooth)] → [Iniciar emparejamiento] → OK` | [Modo avión] Desactivado; ≠ [Opc. remoto inalámbrico (ML-L7)] |

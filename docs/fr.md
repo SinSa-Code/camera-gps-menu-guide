@@ -1,6 +1,6 @@
 # Guides de configuration GPS par appareil (Français)
 
-> Mis à jour: 2026-12-25 · 46 boîtiers Sony, Canon et Nikon vérifiés · Manuels officiels des constructeurs
+> Mis à jour: 2026-12-26 · 46 boîtiers Sony, Canon et Nikon vérifiés · Manuels officiels des constructeurs
 > JSON MIT lisible par machine (11 langues): [`../data/cameras.json`](../data/cameras.json) · [`../data/official-menus.json`](../data/official-menus.json)
 
 ## Réponse rapide
@@ -43,8 +43,8 @@ Chaque génération Sony, Canon et Nikon place le jumelage smartphone dans un me
 | Canon | Canon EOS R7 (Canon R7) | GPS Bluetooth | `MENU → [Fonctions sans fil] → [Connexion Wi-Fi/Bluetooth] → [Connexion au smartphone] → [Ajouter périphérique pr connexion] + MENU → [Fonctions sans fil] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]` | MENU → [Fonctions sans fil] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone] |
 | Canon | Canon EOS R10 (Canon R10) | GPS Bluetooth | `MENU → [Fonctions sans fil] → [Connexion Wi-Fi/Bluetooth] → [Connexion au smartphone] → [Ajouter périphérique pr connexion] + MENU → [Fonctions sans fil] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone]` | MENU → [Fonctions sans fil] → [Réglages dispositif GPS] → [Sél. disp. GPS] → [Smartphone] |
 | Canon | Canon EOS R50 (Canon R50) | GPS Bluetooth | `MENU → [Fonctions sans fil] → [Connexion smartphone(tablette)] → [Ajouter périphérique pr connexion] + MENU → [Fonctions sans fil] → [Réglages GPS] → [GPS via mobile] → [Activer]` | MENU → [Fonctions sans fil] → [Réglages GPS] → [GPS via mobile] → [Activer] |
-| Nikon | Nikon Z8 (Nikon Z 8) | GPS Bluetooth | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé; ≠ [Options télécde sans fil (ML-L7)] |
-| Nikon | Nikon Z9 (Nikon Z 9) | GNSS intégré + BLE | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé; ≠ [Options télécde sans fil (ML-L7)] |
+| Nikon | Nikon Z8 (Nikon Z 8) | GPS Bluetooth | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé |
+| Nikon | Nikon Z9 (Nikon Z 9) | GNSS intégré + BLE | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé |
 | Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | GPS Bluetooth | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé; ≠ [Options télécde sans fil (ML-L7)] |
 | Nikon | Nikon Zf (Nikon Z f) | GPS Bluetooth | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé; ≠ [Options télécde sans fil (ML-L7)] |
 | Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | GPS Bluetooth | `Menu Réseau → [Connecter au périphérique mobile] → [Association (Bluetooth)] → [Démarrer l'association d'appareils] → OK` | [Mode avion] Désactivé; ≠ [Options télécde sans fil (ML-L7)] |
