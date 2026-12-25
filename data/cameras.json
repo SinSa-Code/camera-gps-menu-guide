@@ -1,0 +1,911 @@
+{
+  "updated": "2026-12-25",
+  "total": 45,
+  "sources": {
+    "Sony": "https://helpguide.sony.net/",
+    "Canon": "https://cam.start.canon/",
+    "Nikon": "https://onlinemanual.nikonimglib.com/"
+  },
+  "cameras": [
+    {
+      "slug": "sony-a7-iv",
+      "brand": "Sony",
+      "model": "Sony α7 IV (ILCE-7M4)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7-iv/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7-iv/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7-iv/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7-iv/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7-iv/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7-iv/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7-iv/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7-iv/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7-iv/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7-iv/"
+      }
+    },
+    {
+      "slug": "sony-a7c-ii",
+      "brand": "Sony",
+      "model": "Sony α7C II (ILCE-7CM2)",
+      "menuGeneration": "sony_pcremote",
+      "officialMenuEn": "MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7c-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7c-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7c-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7c-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7c-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7c-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7c-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7c-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7c-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7c-ii/"
+      }
+    },
+    {
+      "slug": "sony-a7cr",
+      "brand": "Sony",
+      "model": "Sony α7CR (ILCE-7CR)",
+      "menuGeneration": "sony_pcremote",
+      "officialMenuEn": "MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7cr/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7cr/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7cr/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7cr/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7cr/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7cr/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7cr/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7cr/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7cr/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7cr/"
+      }
+    },
+    {
+      "slug": "sony-a7r-v",
+      "brand": "Sony",
+      "model": "Sony α7R V (ILCE-7RM5)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7r-v/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7r-v/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7r-v/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7r-v/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7r-v/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7r-v/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7r-v/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7r-v/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7r-v/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7r-v/"
+      }
+    },
+    {
+      "slug": "sony-a7-v",
+      "brand": "Sony",
+      "model": "Sony α7 V (ILCE-7M5)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7-v/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7-v/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7-v/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7-v/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7-v/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7-v/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7-v/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7-v/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7-v/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7-v/"
+      }
+    },
+    {
+      "slug": "sony-a6700",
+      "brand": "Sony",
+      "model": "Sony α6700 (ILCE-6700)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a6700/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a6700/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a6700/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a6700/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a6700/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a6700/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a6700/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a6700/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a6700/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a6700/"
+      }
+    },
+    {
+      "slug": "sony-zv-e10-ii",
+      "brand": "Sony",
+      "model": "Sony ZV-E10 II (ZV-E10M2)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-zv-e10-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-zv-e10-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-zv-e10-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-zv-e10-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-zv-e10-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-zv-e10-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-zv-e10-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-zv-e10-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-zv-e10-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-zv-e10-ii/"
+      }
+    },
+    {
+      "slug": "sony-zv-e1",
+      "brand": "Sony",
+      "model": "Sony ZV-E1",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-zv-e1/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-zv-e1/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-zv-e1/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-zv-e1/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-zv-e1/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-zv-e1/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-zv-e1/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-zv-e1/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-zv-e1/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-zv-e1/"
+      }
+    },
+    {
+      "slug": "sony-a1",
+      "brand": "Sony",
+      "model": "Sony α1 (ILCE-1)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a1/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a1/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a1/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a1/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a1/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a1/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a1/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a1/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a1/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a1/"
+      }
+    },
+    {
+      "slug": "sony-a9-iii",
+      "brand": "Sony",
+      "model": "Sony α9 III (ILCE-9M3)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a9-iii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a9-iii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a9-iii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a9-iii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a9-iii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a9-iii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a9-iii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a9-iii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a9-iii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a9-iii/"
+      }
+    },
+    {
+      "slug": "sony-fx3",
+      "brand": "Sony",
+      "model": "Sony FX3 (ILME-FX3)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-fx3/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-fx3/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-fx3/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-fx3/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-fx3/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-fx3/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-fx3/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-fx3/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-fx3/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-fx3/"
+      }
+    },
+    {
+      "slug": "sony-fx30",
+      "brand": "Sony",
+      "model": "Sony FX30 (ILME-FX30)",
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-fx30/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-fx30/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-fx30/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-fx30/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-fx30/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-fx30/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-fx30/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-fx30/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-fx30/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-fx30/"
+      }
+    },
+    {
+      "slug": "sony-a7-iii",
+      "brand": "Sony",
+      "model": "Sony α7 III (ILCE-7M3)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7-iii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7-iii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7-iii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7-iii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7-iii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7-iii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7-iii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7-iii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7-iii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7-iii/"
+      }
+    },
+    {
+      "slug": "sony-a7c",
+      "brand": "Sony",
+      "model": "Sony α7C (ILCE-7C)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7c/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7c/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7c/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7c/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7c/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7c/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7c/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7c/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7c/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7c/"
+      }
+    },
+    {
+      "slug": "sony-a7r-iv",
+      "brand": "Sony",
+      "model": "Sony α7R IV (ILCE-7RM4)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7r-iv/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7r-iv/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7r-iv/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7r-iv/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7r-iv/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7r-iv/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7r-iv/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7r-iv/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7r-iv/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7r-iv/"
+      }
+    },
+    {
+      "slug": "sony-a7r-iii",
+      "brand": "Sony",
+      "model": "Sony α7R III (ILCE-7RM3)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a7r-iii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a7r-iii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a7r-iii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a7r-iii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a7r-iii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a7r-iii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a7r-iii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a7r-iii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a7r-iii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a7r-iii/"
+      }
+    },
+    {
+      "slug": "sony-a6600",
+      "brand": "Sony",
+      "model": "Sony α6600 (ILCE-6600)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a6600/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a6600/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a6600/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a6600/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a6600/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a6600/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a6600/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a6600/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a6600/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a6600/"
+      }
+    },
+    {
+      "slug": "sony-a6400",
+      "brand": "Sony",
+      "model": "Sony α6400 (ILCE-6400)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a6400/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a6400/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a6400/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a6400/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a6400/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a6400/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a6400/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a6400/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a6400/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a6400/"
+      }
+    },
+    {
+      "slug": "sony-a6100",
+      "brand": "Sony",
+      "model": "Sony α6100 (ILCE-6100)",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-a6100/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-a6100/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-a6100/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-a6100/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-a6100/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-a6100/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-a6100/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-a6100/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-a6100/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-a6100/"
+      }
+    },
+    {
+      "slug": "sony-zv-e10",
+      "brand": "Sony",
+      "model": "Sony ZV-E10",
+      "menuGeneration": "sony_old",
+      "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/sony-zv-e10/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/sony-zv-e10/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/sony-zv-e10/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/sony-zv-e10/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/sony-zv-e10/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/sony-zv-e10/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/sony-zv-e10/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/sony-zv-e10/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/sony-zv-e10/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/sony-zv-e10/"
+      }
+    },
+    {
+      "slug": "canon-eos-r6-mark-iii",
+      "brand": "Canon",
+      "model": "Canon EOS R6 Mark III",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r6-mark-iii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r6-mark-iii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r6-mark-iii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r6-mark-iii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r6-mark-iii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r6-mark-iii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r6-mark-iii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r6-mark-iii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r6-mark-iii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r6-mark-iii/"
+      }
+    },
+    {
+      "slug": "canon-eos-r6-mark-ii",
+      "brand": "Canon",
+      "model": "Canon EOS R6 Mark II",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r6-mark-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r6-mark-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r6-mark-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r6-mark-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r6-mark-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r6-mark-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r6-mark-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r6-mark-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r6-mark-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r6-mark-ii/"
+      }
+    },
+    {
+      "slug": "canon-eos-r5-mark-ii",
+      "brand": "Canon",
+      "model": "Canon EOS R5 Mark II",
+      "menuGeneration": "canon_r5ii",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "[Camera Connect] step + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r5-mark-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r5-mark-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r5-mark-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r5-mark-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r5-mark-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r5-mark-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r5-mark-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r5-mark-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r5-mark-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r5-mark-ii/"
+      }
+    },
+    {
+      "slug": "canon-eos-r1",
+      "brand": "Canon",
+      "model": "Canon EOS R1",
+      "menuGeneration": "canon_r5ii",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "[Camera Connect] step + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r1/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r1/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r1/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r1/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r1/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r1/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r1/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r1/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r1/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r1/"
+      }
+    },
+    {
+      "slug": "canon-eos-r5",
+      "brand": "Canon",
+      "model": "Canon EOS R5",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r5/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r5/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r5/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r5/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r5/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r5/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r5/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r5/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r5/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r5/"
+      }
+    },
+    {
+      "slug": "canon-eos-r6",
+      "brand": "Canon",
+      "model": "Canon EOS R6",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r6/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r6/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r6/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r6/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r6/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r6/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r6/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r6/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r6/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r6/"
+      }
+    },
+    {
+      "slug": "canon-eos-r8",
+      "brand": "Canon",
+      "model": "Canon EOS R8",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r8/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r8/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r8/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r8/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r8/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r8/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r8/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r8/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r8/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r8/"
+      }
+    },
+    {
+      "slug": "canon-eos-rp",
+      "brand": "Canon",
+      "model": "Canon EOS RP",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-rp/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-rp/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-rp/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-rp/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-rp/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-rp/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-rp/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-rp/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-rp/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-rp/"
+      }
+    },
+    {
+      "slug": "canon-eos-r7",
+      "brand": "Canon",
+      "model": "Canon EOS R7",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r7/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r7/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r7/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r7/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r7/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r7/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r7/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r7/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r7/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r7/"
+      }
+    },
+    {
+      "slug": "canon-eos-r10",
+      "brand": "Canon",
+      "model": "Canon EOS R10",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r10/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r10/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r10/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r10/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r10/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r10/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r10/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r10/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r10/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r10/"
+      }
+    },
+    {
+      "slug": "canon-eos-r50",
+      "brand": "Canon",
+      "model": "Canon EOS R50",
+      "menuGeneration": "canon_std",
+      "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/canon-eos-r50/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/canon-eos-r50/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/canon-eos-r50/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/canon-eos-r50/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/canon-eos-r50/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/canon-eos-r50/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/canon-eos-r50/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/canon-eos-r50/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/canon-eos-r50/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/canon-eos-r50/"
+      }
+    },
+    {
+      "slug": "nikon-z8",
+      "brand": "Nikon",
+      "model": "Nikon Z8",
+      "menuGeneration": "nikon_net",
+      "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z8/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z8/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z8/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z8/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z8/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z8/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z8/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z8/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z8/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z8/"
+      }
+    },
+    {
+      "slug": "nikon-z9",
+      "brand": "Nikon",
+      "model": "Nikon Z9",
+      "menuGeneration": "nikon_net",
+      "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z9/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z9/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z9/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z9/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z9/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z9/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z9/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z9/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z9/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z9/"
+      }
+    },
+    {
+      "slug": "nikon-z6iii",
+      "brand": "Nikon",
+      "model": "Nikon Z6III",
+      "menuGeneration": "nikon_net",
+      "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z6iii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z6iii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z6iii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z6iii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z6iii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z6iii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z6iii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z6iii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z6iii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z6iii/"
+      }
+    },
+    {
+      "slug": "nikon-zf",
+      "brand": "Nikon",
+      "model": "Nikon Zf",
+      "menuGeneration": "nikon_net",
+      "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-zf/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-zf/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-zf/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-zf/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-zf/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-zf/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-zf/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-zf/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-zf/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-zf/"
+      }
+    },
+    {
+      "slug": "nikon-z50-ii",
+      "brand": "Nikon",
+      "model": "Nikon Z50 II",
+      "menuGeneration": "nikon_net",
+      "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z50-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z50-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z50-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z50-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z50-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z50-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z50-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z50-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z50-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z50-ii/"
+      }
+    },
+    {
+      "slug": "nikon-z5-ii",
+      "brand": "Nikon",
+      "model": "Nikon Z5 II",
+      "menuGeneration": "nikon_net",
+      "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z5-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z5-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z5-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z5-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z5-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z5-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z5-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z5-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z5-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z5-ii/"
+      }
+    },
+    {
+      "slug": "nikon-z6-ii",
+      "brand": "Nikon",
+      "model": "Nikon Z6 II",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z6-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z6-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z6-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z6-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z6-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z6-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z6-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z6-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z6-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z6-ii/"
+      }
+    },
+    {
+      "slug": "nikon-z7-ii",
+      "brand": "Nikon",
+      "model": "Nikon Z7 II",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z7-ii/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z7-ii/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z7-ii/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z7-ii/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z7-ii/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z7-ii/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z7-ii/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z7-ii/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z7-ii/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z7-ii/"
+      }
+    },
+    {
+      "slug": "nikon-z6",
+      "brand": "Nikon",
+      "model": "Nikon Z6",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z6/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z6/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z6/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z6/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z6/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z6/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z6/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z6/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z6/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z6/"
+      }
+    },
+    {
+      "slug": "nikon-z7",
+      "brand": "Nikon",
+      "model": "Nikon Z7",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z7/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z7/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z7/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z7/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z7/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z7/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z7/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z7/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z7/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z7/"
+      }
+    },
+    {
+      "slug": "nikon-z5",
+      "brand": "Nikon",
+      "model": "Nikon Z5",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z5/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z5/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z5/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z5/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z5/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z5/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z5/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z5/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z5/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z5/"
+      }
+    },
+    {
+      "slug": "nikon-z30",
+      "brand": "Nikon",
+      "model": "Nikon Z30",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z30/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z30/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z30/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z30/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z30/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z30/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z30/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z30/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z30/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z30/"
+      }
+    },
+    {
+      "slug": "nikon-z50",
+      "brand": "Nikon",
+      "model": "Nikon Z50",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-z50/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-z50/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-z50/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-z50/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-z50/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-z50/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-z50/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-z50/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-z50/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-z50/"
+      }
+    },
+    {
+      "slug": "nikon-zfc",
+      "brand": "Nikon",
+      "model": "Nikon Zfc",
+      "menuGeneration": "nikon_setup",
+      "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
+      "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
+      "guides": {
+        "en": "https://shutterpin.sinsa.cc/en/cameras/nikon-zfc/",
+        "ko": "https://shutterpin.sinsa.cc/ko/cameras/nikon-zfc/",
+        "ja": "https://shutterpin.sinsa.cc/ja/cameras/nikon-zfc/",
+        "de": "https://shutterpin.sinsa.cc/de/cameras/nikon-zfc/",
+        "fr": "https://shutterpin.sinsa.cc/fr/cameras/nikon-zfc/",
+        "es": "https://shutterpin.sinsa.cc/es/cameras/nikon-zfc/",
+        "it": "https://shutterpin.sinsa.cc/it/cameras/nikon-zfc/",
+        "pt": "https://shutterpin.sinsa.cc/pt/cameras/nikon-zfc/",
+        "zh-hans": "https://shutterpin.sinsa.cc/zh-hans/cameras/nikon-zfc/",
+        "zh-hant": "https://shutterpin.sinsa.cc/zh-hant/cameras/nikon-zfc/"
+      }
+    }
+  ]
+}
