@@ -22,8 +22,8 @@
 | Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］（FW 2.00以降・Ver. 1.xxは［スマートフォン接続機能］） |
 | Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
-| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］（FW 2.00以降・Ver. 1.xxは［スマートフォン接続機能］） |
-| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
+| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］（FW 3.00以降・Ver. 2.00以前は［スマートフォン接続機能］） |
+| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］（FW 2.00以降・Ver. 1.xxは［スマートフォン接続機能］） |
 | Sony | Sony α7 III (ILCE-7M3) (Sony A7 III, A7III, A7M3) | Bluetooth GPS | `MENU → （ネットワーク） → ［Bluetooth設定］ → ［Bluetooth機能］ → ［入］ → ［ペアリング］ + MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］` | MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］; ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α7C (ILCE-7C) (Sony A7C, Alpha 7C) | Bluetooth GPS | `MENU → （ネットワーク） → ［Bluetooth設定］ → ［Bluetooth機能］ → ［入］ → ［ペアリング］ + MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］` | MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］; ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α7R IV (ILCE-7RM4) (Sony A7R IV, A7RIV, A7R4) | Bluetooth GPS | `MENU → （ネットワーク） → ［Bluetooth設定］ → ［Bluetooth機能］ → ［入］ → ［ペアリング］ + MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］` | MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］; ［Bluetoothリモコン］→［切］ |

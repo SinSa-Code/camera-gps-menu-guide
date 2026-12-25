@@ -22,8 +22,8 @@
 | Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] (펌웨어 2.00+ 기준 · Ver. 1.xx: [스마트폰 연결]) |
 | Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
 | Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
-| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] (펌웨어 2.00+ 기준 · Ver. 1.xx: [스마트폰 연결]) |
-| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
+| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] (펌웨어 3.00+ 기준 · Ver. 2.00 이하: [스마트폰 연결]) |
+| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] (펌웨어 2.00+ 기준 · Ver. 1.xx: [스마트폰 연결]) |
 | Sony | Sony α7 III (ILCE-7M3) (Sony A7 III, A7III, A7M3) | 블루투스 GPS | `MENU → (네트워크) → [Bluetooth 설정] → [Bluetooth 기능] → [켬] → [페어링] + MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]` | MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]; [Bluetooth 리모컨] → [끔] |
 | Sony | Sony α7C (ILCE-7C) (Sony A7C, Alpha 7C) | 블루투스 GPS | `MENU → (네트워크) → [Bluetooth 설정] → [Bluetooth 기능] → [켬] → [페어링] + MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]` | MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]; [Bluetooth 리모컨] → [끔] |
 | Sony | Sony α7R IV (ILCE-7RM4) (Sony A7R IV, A7RIV, A7R4) | 블루투스 GPS | `MENU → (네트워크) → [Bluetooth 설정] → [Bluetooth 기능] → [켬] → [페어링] + MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]` | MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]; [Bluetooth 리모컨] → [끔] |

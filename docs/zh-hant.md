@@ -22,8 +22,8 @@ Sony、Canon、Nikon 不同世代的藍牙配對選單位置不同（例如 Sony
 | Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 2.00+；Ver. 1.xx 為［手機連線功能］） |
 | Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
-| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 2.00+；Ver. 1.xx 為［手機連線功能］） |
-| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
+| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 3.00+；Ver. 2.00 及更早為［手機連線功能］） |
+| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 2.00+；Ver. 1.xx 為［手機連線功能］） |
 | Sony | Sony α7 III (ILCE-7M3) (Sony A7 III, A7III, A7M3) | 藍牙 GPS | `MENU → （網路） → ［Bluetooth設定］ → ［Bluetooth功能］ → ［開］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］` | MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］; ［Bluetooth遙控］→［關］ |
 | Sony | Sony α7C (ILCE-7C) (Sony A7C, Alpha 7C) | 藍牙 GPS | `MENU → （網路） → ［Bluetooth設定］ → ［Bluetooth功能］ → ［開］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］` | MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］; ［Bluetooth遙控］→［關］ |
 | Sony | Sony α7R IV (ILCE-7RM4) (Sony A7R IV, A7RIV, A7R4) | 藍牙 GPS | `MENU → （網路） → ［Bluetooth設定］ → ［Bluetooth功能］ → ［開］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］` | MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］; ［Bluetooth遙控］→［關］ |

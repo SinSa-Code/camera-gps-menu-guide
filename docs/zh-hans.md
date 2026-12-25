@@ -22,8 +22,8 @@
 | Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 2.00+；Ver. 1.xx 为［手机连接功能］） |
 | Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
 | Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
-| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 2.00+；Ver. 1.xx 为［手机连接功能］） |
-| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
+| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 3.00+；Ver. 2.00 及更早为［手机连接功能］） |
+| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 2.00+；Ver. 1.xx 为［手机连接功能］） |
 | Sony | Sony α7 III (ILCE-7M3) (Sony A7 III, A7III, A7M3) | 蓝牙 GPS | `MENU → （网络） → ［Bluetooth设置］ → ［Bluetooth功能］ → ［开］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］` | MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］; ［Bluetooth遥控］→［关］ |
 | Sony | Sony α7C (ILCE-7C) (Sony A7C, Alpha 7C) | 蓝牙 GPS | `MENU → （网络） → ［Bluetooth设置］ → ［Bluetooth功能］ → ［开］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］` | MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］; ［Bluetooth遥控］→［关］ |
 | Sony | Sony α7R IV (ILCE-7RM4) (Sony A7R IV, A7RIV, A7R4) | 蓝牙 GPS | `MENU → （网络） → ［Bluetooth设置］ → ［Bluetooth功能］ → ［开］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］` | MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］; ［Bluetooth遥控］→［关］ |
