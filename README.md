@@ -12,7 +12,7 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 ## Why Bluetooth Camera Geotagging Breaks (The 4 Most Common Traps)
 
 1. **Sony menu split across 3 generations & remote conflict:**
-   - **α7 IV, α7R V, α7 V, α9 III, FX3, FX30, ZV-E10 II, ZV-E1, α1, α1 II:** `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` *(Note: applies to FW 2.00+ on α1, α7 IV, and FX30 [Ver. 1.xx used `[Smartphone Connect]`], and FW 3.00+ on FX3 [Ver. 2.00 & earlier used `[Smartphone Connect]`].)*
+   - **α7 IV, α7R V, α7 V, α9 III, FX3, FX30, ZV-E10 II, ZV-E1, α1, α1 II:** `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` *(Note: applies to FW 2.00+ on α1, α7 IV, α7R V, and FX30 [Ver. 1.xx used `[Smartphone Connect]`], and FW 3.00+ on FX3 [Ver. 2.00 & earlier used `[Smartphone Connect]`].)*
    - **α7C II, α7CR, α6700:** `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` *(compact & APS-C bodies move smartphone connection under PC Remote!)*
    - **α7 III, α7C, α7R IV, α7R III, α6600, α6400, α6100, ZV-E10:** `MENU → (Network) → [Bluetooth Settings] → [Bluetooth Function] → [On]`, then `[Bluetooth Settings] → [Pairing]` **AND** enable `[Loc. Info. Link Set.] → [Location Info. Link] → [On]` *(labeled `[Location Info. Link Set.]` on α7C, α7R IV, and ZV-E10)*.
    - On many Sony Alpha bodies, leaving `[Bluetooth Rmt Ctrl]` **On** pauses incoming GPS packets — set it to **Off**.
@@ -41,7 +41,7 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off]; FW 2.00+ (Ver. 1.xx: [Smartphone Connect]) |
 | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth GPS | `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
 | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | Bluetooth GPS | `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
-| Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
+| Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off]; FW 2.00+ (Ver. 1.xx: [Smartphone Connect]) |
 | Sony α7 V (ILCE-7M5) (Sony A7 V, A7V, A7M5) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
 | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | Bluetooth GPS | `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
 | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |

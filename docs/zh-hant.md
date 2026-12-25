@@ -14,7 +14,7 @@ Sony、Canon、Nikon 不同世代的藍牙配對選單位置不同（例如 Sony
 | Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 2.00+；Ver. 1.xx 為［手機連線功能］） |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | 藍牙 GPS | `MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | 藍牙 GPS | `MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
-| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
+| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］（韌體 2.00+；Ver. 1.xx 為［手機連線功能］） |
 | Sony | Sony α7 V (ILCE-7M5) (Sony A7 V, A7V, A7M5) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | 藍牙 GPS | `MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |
 | Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | 藍牙 GPS | `MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］` | ［Bluetooth遙控］→［關］ |

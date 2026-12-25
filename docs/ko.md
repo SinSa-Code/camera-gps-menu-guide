@@ -14,7 +14,7 @@
 | Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] (펌웨어 2.00+ 기준 · Ver. 1.xx: [스마트폰 연결]) |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | 블루투스 GPS | `MENU → (네트워크) → [연결/PC 원격] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | 블루투스 GPS | `MENU → (네트워크) → [연결/PC 원격] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
-| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
+| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] (펌웨어 2.00+ 기준 · Ver. 1.xx: [스마트폰 연결]) |
 | Sony | Sony α7 V (ILCE-7M5) (Sony A7 V, A7V, A7M5) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
 | Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | 블루투스 GPS | `MENU → (네트워크) → [연결/PC 원격] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
 | Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |

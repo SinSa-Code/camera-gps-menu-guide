@@ -19,7 +19,7 @@
 | Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съемка] → [Подкл. к смартфону]` | [ПДУ Bluetooth] → [Выкл] (FW 2.00+; Ver. 1.xx: [Подкл. смартфона]) |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]` | Пункт перенесён в «Удален. ПК»; [ПДУ Bluetooth] → [Выкл] |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]` | Пункт перенесён в «Удален. ПК»; [ПДУ Bluetooth] → [Выкл] |
-| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съемка] → [Подкл. к смартфону]` | [ПДУ Bluetooth] → [Выкл] |
+| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съемка] → [Подкл. к смартфону]` | [ПДУ Bluetooth] → [Выкл] (FW 2.00+; Ver. 1.xx: [Подкл. смартфона]) |
 | Sony | Sony α7 V (ILCE-7M5) (Sony A7 V, A7V, A7M5) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съемка] → [Подкл. к смартфону]` | [ПДУ Bluetooth] → [Выкл] |
 | Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]` | Пункт перенесён в «Удален. ПК»; [ПДУ Bluetooth] → [Выкл] |
 | Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съемка] → [Подкл. к смартфону]` | [ПДУ Bluetooth] → [Выкл] |

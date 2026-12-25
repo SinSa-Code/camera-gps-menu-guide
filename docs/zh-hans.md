@@ -14,7 +14,7 @@
 | Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 2.00+；Ver. 1.xx 为［手机连接功能］） |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | 蓝牙 GPS | `MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | 蓝牙 GPS | `MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
-| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
+| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 2.00+；Ver. 1.xx 为［手机连接功能］） |
 | Sony | Sony α7 V (ILCE-7M5) (Sony A7 V, A7V, A7M5) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
 | Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | 蓝牙 GPS | `MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
 | Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |

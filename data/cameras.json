@@ -112,7 +112,7 @@
       ],
       "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
-      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]; FW 2.00+ (Ver. 1.xx: [Smartphone Connect])",
       "officialMenus": {
         "en": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
         "ko": "MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]",
