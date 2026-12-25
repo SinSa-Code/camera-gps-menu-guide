@@ -22,8 +22,8 @@
     "en": {
       "sonyModern": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "sonyPcRemote": "MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]",
-      "sonyOldPair": "MENU → (Network) → [Bluetooth Settings] → [Bluetooth Function] → [On] → [Pairing]",
-      "sonyOldLoc": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
+      "sonyOldPair": "MENU → (Network) → [Bluetooth Settings] → [Bluetooth Function] → [On], then [Bluetooth Settings] → [Pairing]",
+      "sonyOldLoc": "MENU → (Network) → [Loc. Info. Link Set.] → [Location Info. Link] → [On]",
       "sonyRmt": "[Bluetooth Rmt Ctrl] → [Off]",
       "canonStd": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to]",
       "canonR5ii": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to]",
