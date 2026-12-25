@@ -36,8 +36,8 @@
 | Canon | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | 蓝牙 GPS | `MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
 | Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | 蓝牙 GPS | `MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［Camera Connect］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ （另加［Camera Connect］步骤） |
 | Canon | Canon EOS R1 (Canon R1) | 内置 GNSS + BLE | `MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［Camera Connect］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ （另加［Camera Connect］步骤） |
-| Canon | Canon EOS R5 (Canon R5) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
-| Canon | Canon EOS R6 (Canon R6) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
+| Canon | Canon EOS R5 (Canon R5) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
+| Canon | Canon EOS R6 (Canon R6) | 蓝牙 GPS | `MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
 | Canon | Canon EOS R8 (Canon R8) | 蓝牙 GPS | `MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
 | Canon | Canon EOS RP (Canon RP) | 蓝牙 GPS | `MENU → ［设置（扳手）］选项卡 → ［无线通信设置］ → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］` | 设置（扳手）选项卡；在 App 中开启手机 GPS 传输 |
 | Canon | Canon EOS R7 (Canon R7) | 蓝牙 GPS | `MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］` | MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］ |
