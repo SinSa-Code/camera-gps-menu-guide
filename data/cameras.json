@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "total": 45,
+  "updated": "2026-12-26",
+  "total": 46,
   "sources": {
     "Sony": "https://helpguide.sony.net/",
     "Canon": "https://cam.start.canon/",
@@ -11,6 +11,14 @@
       "slug": "sony-a7-iv",
       "brand": "Sony",
       "model": "Sony α7 IV (ILCE-7M4)",
+      "aliases": [
+        "Sony A7 IV",
+        "A7IV",
+        "A7M4",
+        "A74",
+        "Alpha 7 IV"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -31,6 +39,13 @@
       "slug": "sony-a7c-ii",
       "brand": "Sony",
       "model": "Sony α7C II (ILCE-7CM2)",
+      "aliases": [
+        "Sony A7C II",
+        "A7C2",
+        "A7CII",
+        "Alpha 7C II"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_pcremote",
       "officialMenuEn": "MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -51,6 +66,11 @@
       "slug": "sony-a7cr",
       "brand": "Sony",
       "model": "Sony α7CR (ILCE-7CR)",
+      "aliases": [
+        "Sony A7CR",
+        "Alpha 7CR"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_pcremote",
       "officialMenuEn": "MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -71,6 +91,13 @@
       "slug": "sony-a7r-v",
       "brand": "Sony",
       "model": "Sony α7R V (ILCE-7RM5)",
+      "aliases": [
+        "Sony A7R V",
+        "A7RV",
+        "A7R5",
+        "Alpha 7R V"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -91,6 +118,14 @@
       "slug": "sony-a7-v",
       "brand": "Sony",
       "model": "Sony α7 V (ILCE-7M5)",
+      "aliases": [
+        "Sony A7 V",
+        "A7V",
+        "A7M5",
+        "A75",
+        "Alpha 7 V"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -111,6 +146,11 @@
       "slug": "sony-a6700",
       "brand": "Sony",
       "model": "Sony α6700 (ILCE-6700)",
+      "aliases": [
+        "Sony A6700",
+        "Alpha 6700"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -131,6 +171,12 @@
       "slug": "sony-zv-e10-ii",
       "brand": "Sony",
       "model": "Sony ZV-E10 II (ZV-E10M2)",
+      "aliases": [
+        "Sony ZV-E10 Mark II",
+        "ZVE10 II",
+        "ZVE10M2"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -151,6 +197,10 @@
       "slug": "sony-zv-e1",
       "brand": "Sony",
       "model": "Sony ZV-E1",
+      "aliases": [
+        "Sony ZVE1"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -171,6 +221,11 @@
       "slug": "sony-a1",
       "brand": "Sony",
       "model": "Sony α1 (ILCE-1)",
+      "aliases": [
+        "Sony A1",
+        "Alpha 1"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -188,9 +243,42 @@
       }
     },
     {
+      "slug": "sony-a1-ii",
+      "brand": "Sony",
+      "model": "Sony α1 II (ILCE-1M2)",
+      "aliases": [
+        "Sony A1 II",
+        "A1M2",
+        "Alpha 1 II"
+      ],
+      "hasBuiltInGps": false,
+      "menuGeneration": "sony_modern",
+      "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "guides": {
+        "en": "https://shutterpin.app/en/cameras/sony-a1-ii/",
+        "ko": "https://shutterpin.app/ko/cameras/sony-a1-ii/",
+        "ja": "https://shutterpin.app/ja/cameras/sony-a1-ii/",
+        "de": "https://shutterpin.app/de/cameras/sony-a1-ii/",
+        "fr": "https://shutterpin.app/fr/cameras/sony-a1-ii/",
+        "es": "https://shutterpin.app/es/cameras/sony-a1-ii/",
+        "it": "https://shutterpin.app/it/cameras/sony-a1-ii/",
+        "pt": "https://shutterpin.app/pt/cameras/sony-a1-ii/",
+        "zh-hans": "https://shutterpin.app/zh-hans/cameras/sony-a1-ii/",
+        "zh-hant": "https://shutterpin.app/zh-hant/cameras/sony-a1-ii/"
+      }
+    },
+    {
       "slug": "sony-a9-iii",
       "brand": "Sony",
       "model": "Sony α9 III (ILCE-9M3)",
+      "aliases": [
+        "Sony A9 III",
+        "A9III",
+        "A9M3",
+        "Alpha 9 III"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -211,6 +299,10 @@
       "slug": "sony-fx3",
       "brand": "Sony",
       "model": "Sony FX3 (ILME-FX3)",
+      "aliases": [
+        "Sony FX3"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -231,6 +323,10 @@
       "slug": "sony-fx30",
       "brand": "Sony",
       "model": "Sony FX30 (ILME-FX30)",
+      "aliases": [
+        "Sony FX30"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
       "officialMenuEn": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
       "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
@@ -251,6 +347,14 @@
       "slug": "sony-a7-iii",
       "brand": "Sony",
       "model": "Sony α7 III (ILCE-7M3)",
+      "aliases": [
+        "Sony A7 III",
+        "A7III",
+        "A7M3",
+        "A73",
+        "Alpha 7 III"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -271,6 +375,11 @@
       "slug": "sony-a7c",
       "brand": "Sony",
       "model": "Sony α7C (ILCE-7C)",
+      "aliases": [
+        "Sony A7C",
+        "Alpha 7C"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -291,6 +400,13 @@
       "slug": "sony-a7r-iv",
       "brand": "Sony",
       "model": "Sony α7R IV (ILCE-7RM4)",
+      "aliases": [
+        "Sony A7R IV",
+        "A7RIV",
+        "A7R4",
+        "Alpha 7R IV"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -311,6 +427,13 @@
       "slug": "sony-a7r-iii",
       "brand": "Sony",
       "model": "Sony α7R III (ILCE-7RM3)",
+      "aliases": [
+        "Sony A7R III",
+        "A7RIII",
+        "A7R3",
+        "Alpha 7R III"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -331,6 +454,11 @@
       "slug": "sony-a6600",
       "brand": "Sony",
       "model": "Sony α6600 (ILCE-6600)",
+      "aliases": [
+        "Sony A6600",
+        "Alpha 6600"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -351,6 +479,11 @@
       "slug": "sony-a6400",
       "brand": "Sony",
       "model": "Sony α6400 (ILCE-6400)",
+      "aliases": [
+        "Sony A6400",
+        "Alpha 6400"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -371,6 +504,11 @@
       "slug": "sony-a6100",
       "brand": "Sony",
       "model": "Sony α6100 (ILCE-6100)",
+      "aliases": [
+        "Sony A6100",
+        "Alpha 6100"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -391,6 +529,10 @@
       "slug": "sony-zv-e10",
       "brand": "Sony",
       "model": "Sony ZV-E10",
+      "aliases": [
+        "Sony ZVE10"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "sony_old",
       "officialMenuEn": "MENU → (Network) → [Bluetooth Settings] → [Pairing] + MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]",
       "keyRequirementEn": "MENU → (Network) → [Location Info. Link Set.] → [Location Info. Link] → [On]; [Bluetooth Rmt Ctrl] → [Off]",
@@ -411,6 +553,13 @@
       "slug": "canon-eos-r6-mark-iii",
       "brand": "Canon",
       "model": "Canon EOS R6 Mark III",
+      "aliases": [
+        "Canon R6 Mark III",
+        "R6 Mark 3",
+        "R6 III",
+        "R63"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -431,6 +580,13 @@
       "slug": "canon-eos-r6-mark-ii",
       "brand": "Canon",
       "model": "Canon EOS R6 Mark II",
+      "aliases": [
+        "Canon R6 Mark II",
+        "R6 Mark 2",
+        "R6 II",
+        "R62"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -451,6 +607,13 @@
       "slug": "canon-eos-r5-mark-ii",
       "brand": "Canon",
       "model": "Canon EOS R5 Mark II",
+      "aliases": [
+        "Canon R5 Mark II",
+        "R5 Mark 2",
+        "R5 II",
+        "R52"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_r5ii",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "[Camera Connect] step + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -471,6 +634,10 @@
       "slug": "canon-eos-r1",
       "brand": "Canon",
       "model": "Canon EOS R1",
+      "aliases": [
+        "Canon R1"
+      ],
+      "hasBuiltInGps": true,
       "menuGeneration": "canon_r5ii",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "[Camera Connect] step + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -491,6 +658,10 @@
       "slug": "canon-eos-r5",
       "brand": "Canon",
       "model": "Canon EOS R5",
+      "aliases": [
+        "Canon R5"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -511,6 +682,10 @@
       "slug": "canon-eos-r6",
       "brand": "Canon",
       "model": "Canon EOS R6",
+      "aliases": [
+        "Canon R6"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -531,6 +706,10 @@
       "slug": "canon-eos-r8",
       "brand": "Canon",
       "model": "Canon EOS R8",
+      "aliases": [
+        "Canon R8"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -551,6 +730,10 @@
       "slug": "canon-eos-rp",
       "brand": "Canon",
       "model": "Canon EOS RP",
+      "aliases": [
+        "Canon RP"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -571,6 +754,10 @@
       "slug": "canon-eos-r7",
       "brand": "Canon",
       "model": "Canon EOS R7",
+      "aliases": [
+        "Canon R7"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -591,6 +778,10 @@
       "slug": "canon-eos-r10",
       "brand": "Canon",
       "model": "Canon EOS R10",
+      "aliases": [
+        "Canon R10"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -611,6 +802,10 @@
       "slug": "canon-eos-r50",
       "brand": "Canon",
       "model": "Canon EOS R50",
+      "aliases": [
+        "Canon R50"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "canon_std",
       "officialMenuEn": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
       "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
@@ -631,6 +826,10 @@
       "slug": "nikon-z8",
       "brand": "Nikon",
       "model": "Nikon Z8",
+      "aliases": [
+        "Nikon Z 8"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_net",
       "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
@@ -651,6 +850,10 @@
       "slug": "nikon-z9",
       "brand": "Nikon",
       "model": "Nikon Z9",
+      "aliases": [
+        "Nikon Z 9"
+      ],
+      "hasBuiltInGps": true,
       "menuGeneration": "nikon_net",
       "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
@@ -671,6 +874,12 @@
       "slug": "nikon-z6iii",
       "brand": "Nikon",
       "model": "Nikon Z6III",
+      "aliases": [
+        "Nikon Z6 III",
+        "Z6 3",
+        "Z6M3"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_net",
       "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
@@ -691,6 +900,10 @@
       "slug": "nikon-zf",
       "brand": "Nikon",
       "model": "Nikon Zf",
+      "aliases": [
+        "Nikon Z f"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_net",
       "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
@@ -711,6 +924,11 @@
       "slug": "nikon-z50-ii",
       "brand": "Nikon",
       "model": "Nikon Z50 II",
+      "aliases": [
+        "Nikon Z50II",
+        "Z50 2"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_net",
       "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
@@ -731,6 +949,11 @@
       "slug": "nikon-z5-ii",
       "brand": "Nikon",
       "model": "Nikon Z5 II",
+      "aliases": [
+        "Nikon Z5II",
+        "Z5 2"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_net",
       "officialMenuEn": "Network menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "[Airplane mode] Off; avoid [Wireless remote (ML-L7) options]",
@@ -751,6 +974,11 @@
       "slug": "nikon-z6-ii",
       "brand": "Nikon",
       "model": "Nikon Z6 II",
+      "aliases": [
+        "Nikon Z6II",
+        "Z6 2"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -771,6 +999,11 @@
       "slug": "nikon-z7-ii",
       "brand": "Nikon",
       "model": "Nikon Z7 II",
+      "aliases": [
+        "Nikon Z7II",
+        "Z7 2"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -791,6 +1024,10 @@
       "slug": "nikon-z6",
       "brand": "Nikon",
       "model": "Nikon Z6",
+      "aliases": [
+        "Nikon Z 6"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -811,6 +1048,10 @@
       "slug": "nikon-z7",
       "brand": "Nikon",
       "model": "Nikon Z7",
+      "aliases": [
+        "Nikon Z 7"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -831,6 +1072,10 @@
       "slug": "nikon-z5",
       "brand": "Nikon",
       "model": "Nikon Z5",
+      "aliases": [
+        "Nikon Z 5"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -851,6 +1096,10 @@
       "slug": "nikon-z30",
       "brand": "Nikon",
       "model": "Nikon Z30",
+      "aliases": [
+        "Nikon Z 30"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -871,6 +1120,10 @@
       "slug": "nikon-z50",
       "brand": "Nikon",
       "model": "Nikon Z50",
+      "aliases": [
+        "Nikon Z 50"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
@@ -891,6 +1144,10 @@
       "slug": "nikon-zfc",
       "brand": "Nikon",
       "model": "Nikon Zfc",
+      "aliases": [
+        "Nikon Z fc"
+      ],
+      "hasBuiltInGps": false,
       "menuGeneration": "nikon_setup",
       "officialMenuEn": "Setup menu → [Connect to smart device] → [Pairing (Bluetooth)] → [Start pairing] → OK",
       "keyRequirementEn": "Setup menu (no Network menu); [Airplane mode] Off",
