@@ -604,7 +604,7 @@
       ],
       "hasBuiltInGps": false,
       "menuGeneration": "canon_r5ii",
-      "keyRequirementEn": "[Camera Connect] → MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] (+ [Camera Connect] step)",
       "officialMenus": {
         "en": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
         "ko": "MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [Camera Connect] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",
@@ -627,7 +627,7 @@
       ],
       "hasBuiltInGps": true,
       "menuGeneration": "canon_r5ii",
-      "keyRequirementEn": "[Camera Connect] → MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
+      "keyRequirementEn": "MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] (+ [Camera Connect] step)",
       "officialMenus": {
         "en": "MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]",
         "ko": "MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [Camera Connect] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]",

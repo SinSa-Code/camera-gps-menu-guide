@@ -9,7 +9,7 @@
 
 ## メーカー別カメラ設定ガイド (46)
 
-| メーカー | 機種名（別表記） | 内蔵GPS | 公式Bluetooth GPSメニュー経路 | 必須設定・注意点 |
+| メーカー | 機種名（別表記） | GPS方式 | 公式Bluetooth GPSメニュー経路 | 必須設定・注意点 |
 |---|---|---|---|---|
 | Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/PCリモート］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
@@ -34,8 +34,8 @@
 | Sony | Sony ZV-E10 (Sony ZVE10) | Bluetooth GPS | `MENU → （ネットワーク） → ［Bluetooth設定］ → ［ペアリング］ + MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］` | MENU → （ネットワーク） → ［位置情報連動設定］ → ［位置情報連動］ → ［入］; ［Bluetoothリモコン］→［切］ |
 | Canon | Canon EOS R6 Mark III (Canon R6 Mark III, R6 Mark 3, R6 III) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
-| Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［Camera Connect］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | [Camera Connect] → MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
-| Canon | Canon EOS R1 (Canon R1) | 内蔵GNSS + BLE | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［Camera Connect］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | [Camera Connect] → MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
+| Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［Camera Connect］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ (+ [Camera Connect] step) |
+| Canon | Canon EOS R1 (Canon R1) | 内蔵GNSS + BLE | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［Camera Connect］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ (+ [Camera Connect] step) |
 | Canon | Canon EOS R5 (Canon R5) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R6 (Canon R6) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |
 | Canon | Canon EOS R8 (Canon R8) | Bluetooth GPS | `MENU → ［通信機能］タブ → ［スマートフォン(タブレット)と接続］ → ［接続機器の追加］ + MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］` | MENU → ［通信機能］タブ → ［GPS機器の設定］ → ［GPS機器の選択］ → ［スマートフォン］ |

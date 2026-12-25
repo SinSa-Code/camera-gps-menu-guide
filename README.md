@@ -1,10 +1,10 @@
 # Camera Bluetooth GPS Menu Guide (Sony Alpha · Canon EOS R · Nikon Z)
 
-An open, verified reference of **exact official camera menu paths** for real-time Bluetooth GPS geotagging across **46 Sony, Canon, and Nikon mirrorless cameras** in **10 official camera UI languages** (+ Russian reference table).
+An open, non-commercial reference of **exact official camera menu paths** for real-time Bluetooth GPS geotagging across **46 Sony, Canon, and Nikon mirrorless cameras** in **10 official camera UI languages** (+ Russian summary table).
 
 Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/official-menus.json`](data/official-menus.json) is verified directly against official manufacturer manuals ([Sony Help Guide](https://helpguide.sony.net/), [Canon Online Manuals](https://cam.start.canon/), [Nikon Online Manuals](https://onlinemanual.nikonimglib.com/)). Works identically with official apps (`Creators' App`, `Imaging Edge Mobile`, `Camera Connect`, `SnapBridge`), open-source tools like `Alpha GPS`, or custom BLE clients.
 
-- **Machine-readable MIT JSON (all 46 models × 10 UI languages):** [`data/cameras.json`](data/cameras.json) · [`data/official-menus.json`](data/official-menus.json)
+- **Machine-readable MIT JSON (46 models × 10 UI languages):** [`data/cameras.json`](data/cameras.json) · [`data/official-menus.json`](data/official-menus.json)
 - **Last verified:** 2026-12-25
 
 ---
@@ -15,10 +15,10 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
    - **α7 IV, α7R V, α7 V, α6700, α9 III, FX3, FX30, ZV-E10 II, ZV-E1, α1, α1 II:** `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]`
    - **α7C II, α7CR:** `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` *(compact bodies move smartphone connection under PC Remote!)*
    - **α7 III, α7C, α7R IV, α7R III, α6600, α6400, α6100, ZV-E10:** `MENU → (Network) → [Bluetooth Settings] → [Pairing]` **AND** explicitly enable `[Location Info. Link Set.] → [Location Info. Link] → [On]`.
-   - On Sony bodies, leaving `[Bluetooth Rmt Ctrl]` **On** pauses incoming GPS packets — set it to **Off**.
+   - On many Sony Alpha bodies, leaving `[Bluetooth Rmt Ctrl]` **On** pauses incoming GPS packets — set it to **Off**.
 2. **Canon EOS R connects via Bluetooth but writes blank EXIF:**
    - Pairing via `[Connect to smartphone(tablet)]` alone does **not** record GPS coordinates. You must also enable `MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]`.
-   - On **EOS R5 Mark II** and **EOS R1**, there is an extra `[Camera Connect]` step before `[Add a device to connect to]`.
+   - On **EOS R5 Mark II** and **EOS R1**, there is an extra `[Camera Connect]` step before `[Add a device to connect to]`. *(Note: EOS R1 and Nikon Z9 in the matrix below — plus EOS R3 outside the matrix — also include built-in GNSS/GPS.)*
    - Canon cameras keep only **one** active Bluetooth smartphone pairing slot at a time.
 3. **Nikon Z Setup menu vs. Network menu & ML-L7 trap:**
    - **Z8, Z9, Z6III, Zf, Z50 II, Z5 II** place pairing in the **Network menu**.
@@ -63,8 +63,8 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 |---|---|---|---|
 | Canon EOS R6 Mark III (Canon R6 Mark III, R6 Mark 3, R6 III) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
 | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
-| Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | [Camera Connect] → MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
-| Canon EOS R1 (Canon R1) | Built-in GNSS + BLE | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | [Camera Connect] → MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
+| Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] (+ [Camera Connect] step) |
+| Canon EOS R1 (Canon R1) | Built-in GNSS + BLE | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Camera Connect] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] (+ [Camera Connect] step) |
 | Canon EOS R5 (Canon R5) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
 | Canon EOS R6 (Canon R6) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
 | Canon EOS R8 (Canon R8) | Bluetooth GPS | `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to] + MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]` | MENU → [Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone] |
@@ -108,7 +108,7 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 | Português (`pt-BR`) | [docs/pt.md](docs/pt.md) | Included in `data/cameras.json` |
 | 简体中文 (`zh-Hans`) | [docs/zh-hans.md](docs/zh-hans.md) | Included in `data/cameras.json` |
 | 繁體中文 (`zh-Hant`) | [docs/zh-hant.md](docs/zh-hant.md) | Included in `data/cameras.json` |
-| Русский (`ru`) | [docs/ru.md](docs/ru.md) | Russian reference table (46 models) |
+| Русский (`ru`) | [docs/ru.md](docs/ru.md) | Russian reference table (46 models; JSON has 10 UI langs) |
 
 ---
 
@@ -133,11 +133,9 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 
 ---
 
-## About & License
-
-Maintained by **[Sinsa Bridge](https://sinsabridge.com/)** while building **[ShutterPin](https://shutterpin.app/en/)** (cross-brand Bluetooth GPS geotagging for Sony, Canon, and Nikon on iOS/Android, plus standalone Apple Watch GPS for Sony Alpha).
+## License & Contributions
 
 - Documentation (`README.md`, `docs/*.md`): **CC-BY-4.0**
 - JSON datasets (`data/*.json`): **MIT License**
-- Pull requests correcting or adding official camera menu paths (with official manufacturer Help Guide / Online Manual URL citation) are welcome.
+- Maintained by [SinSa-Code](https://github.com/SinSa-Code). Pull requests correcting or adding official camera menu paths (with official manufacturer Help Guide / Online Manual URL citation) are welcome.
 - *Not affiliated with Sony Corporation, Canon Inc., or Nikon Corporation. All trademarks belong to their respective owners.*

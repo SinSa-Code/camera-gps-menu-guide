@@ -9,7 +9,7 @@
 
 ## 브랜드별 카메라 설정 가이드 (46)
 
-| 브랜드 | 모델명 (검색 별칭) | 내장 GPS | 공식 블루투스 GPS 메뉴 경로 | 필수 설정 / 주의사항 |
+| 브랜드 | 모델명 (검색 별칭) | GPS 유형 | 공식 블루투스 GPS 메뉴 경로 | 필수 설정 / 주의사항 |
 |---|---|---|---|---|
 | Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | 블루투스 GPS | `MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | 블루투스 GPS | `MENU → (네트워크) → [연결/PC 원격] → [스마트폰 연결]` | [Bluetooth 리모컨] → [끔] |
@@ -34,8 +34,8 @@
 | Sony | Sony ZV-E10 (Sony ZVE10) | 블루투스 GPS | `MENU → (네트워크) → [Bluetooth 설정] → [페어링] + MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]` | MENU → (네트워크) → [위치정보 연동 설정] → [위치 정보 연동] → [켬]; [Bluetooth 리모컨] → [끔] |
 | Canon | Canon EOS R6 Mark III (Canon R6 Mark III, R6 Mark 3, R6 III) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
 | Canon | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
-| Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [Camera Connect] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | [Camera Connect] → MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
-| Canon | Canon EOS R1 (Canon R1) | 내장 GNSS + BLE | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [Camera Connect] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | [Camera Connect] → MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
+| Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [Camera Connect] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] (+ [Camera Connect] step) |
+| Canon | Canon EOS R1 (Canon R1) | 내장 GNSS + BLE | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [Camera Connect] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] (+ [Camera Connect] step) |
 | Canon | Canon EOS R5 (Canon R5) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
 | Canon | Canon EOS R6 (Canon R6) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
 | Canon | Canon EOS R8 (Canon R8) | 블루투스 GPS | `MENU → [통신 기능] 탭 → [스마트폰에 접속(태블릿)] → [연결할 장치를 추가합니다] + MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰]` | MENU → [통신 기능] 탭 → [GPS 장비 설정] → [GPS 장비 선택] → [스마트폰] |
