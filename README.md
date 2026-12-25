@@ -12,15 +12,16 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 ## Why Bluetooth Camera Geotagging Breaks (The 4 Most Common Traps)
 
 1. **Sony menu split across 3 generations & remote conflict:**
-   - **α7 IV, α7R V, α7 V, α6700, α9 III, FX3, FX30, ZV-E10 II, ZV-E1, α1, α1 II:** `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]`
-   - **α7C II, α7CR:** `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` *(compact bodies move smartphone connection under PC Remote!)*
-   - **α7 III, α7C, α7R IV, α7R III, α6600, α6400, α6100, ZV-E10:** `MENU → (Network) → [Bluetooth Settings] → [Pairing]` **AND** explicitly enable `[Location Info. Link Set.] → [Location Info. Link] → [On]`.
+   - **α7 IV, α7R V, α7 V, α9 III, FX3, FX30, ZV-E10 II, ZV-E1, α1, α1 II:** `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` *(Note: on α1, α7 IV, and FX3 this path applies to FW 2.00+; Ver. 1.xx used `[Smartphone Connect]`.)*
+   - **α7C II, α7CR, α6700:** `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` *(compact & APS-C bodies move smartphone connection under PC Remote!)*
+   - **α7 III, α7C, α7R IV, α7R III, α6600, α6400, α6100, ZV-E10:** `MENU → (Network) → [Bluetooth Settings] → [Bluetooth Function] → [On] → [Pairing]` **AND** explicitly enable `[Location Info. Link Set.] → [Location Info. Link] → [On]`.
    - On many Sony Alpha bodies, leaving `[Bluetooth Rmt Ctrl]` **On** pauses incoming GPS packets — set it to **Off**.
-2. **Canon EOS R connects via Bluetooth but writes blank EXIF — plus 3 menu generations:**
-   - **EOS R6 Mark II/III, R8, R7, R10, R50:** `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to]` + `[GPS device settings] → [Select GPS device] → [Smartphone]`.
+2. **Canon EOS R connects via Bluetooth but writes blank EXIF — plus 4 menu generations:**
+   - **EOS R6 Mark II/III & R8:** `MENU → [Communication functions] → [Connect to smartphone(tablet)] → [Add a device to connect to]` + `[Communication functions] → [GPS device settings] → [Select GPS device] → [Smartphone]`.
    - **EOS R5 Mark II & EOS R1:** add an extra `[Camera Connect]` step before `[Add a device to connect to]`. *(Note: EOS R1 and Nikon Z9 in the matrix below — plus EOS R3 outside the matrix — also include built-in GNSS/GPS.)*
-   - **First-gen EOS R5 & EOS R6:** live under `MENU → [Wireless features] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone]` + `[GPS device settings] → [Select GPS device] → [Smartphone]`.
-   - **EOS RP:** lives under the wrench tab `MENU → [Set-up (wrench)] → [Wireless communication settings] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone]`.
+   - **EOS R5, EOS R6, EOS R7 & EOS R10:** live under `MENU → [Wireless features] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone]` + `[Wireless features] → [GPS device settings] → [Select GPS device] → [Smartphone]`.
+   - **EOS R50:** uses `MENU → [Wireless features] → [Connect to smartphone(tablet)] → [Add a device to connect to]` + `[Wireless features] → [GPS settings] → [GPS via mobile] → [Enable]` *(no `[Select GPS device]` menu; GP-E2 is not supported on EOS R50)*.
+   - **EOS RP:** lives under the wrench tab `MENU → [Set-up (wrench)] → [Wireless communication settings] → [Wi-Fi/Bluetooth connection] → [Connect to smartphone]` *(enable GPS via smartphone in the connected app)*.
    - Canon cameras keep only **one** active Bluetooth smartphone pairing slot at a time.
 3. **Nikon Z Setup menu vs. Network menu & ML-L7 trap:**
    - **Z8, Z9, Z6III, Zf, Z50 II, Z5 II** place pairing in the **Network menu**.
