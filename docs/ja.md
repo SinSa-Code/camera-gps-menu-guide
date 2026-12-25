@@ -11,7 +11,7 @@
 
 | メーカー | 機種名（別表記） | GPS方式 | 公式Bluetooth GPSメニュー経路 | 必須設定・注意点 |
 |---|---|---|---|---|
-| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
+| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］（FW 2.00以降・Ver. 1.xxは［スマートフォン接続機能］） |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/PCリモート］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/PCリモート］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |
 | Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → （ネットワーク） → ［接続/リモート撮影］ → ［スマートフォン接続］` | ［Bluetoothリモコン］→［切］ |

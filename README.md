@@ -37,7 +37,7 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 
 | Model (Common Search Names) | GPS Type | Official Bluetooth GPS Menu Path (EN) | Required Setting / Watch-Out |
 |---|---|---|---|
-| Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
+| Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off]; FW 2.00+ (Ver. 1.xx: [Smartphone Connect]) |
 | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth GPS | `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
 | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | Bluetooth GPS | `MENU → (Network) → [Cnct./PC Remote] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
 | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]` | [Bluetooth Rmt Ctrl] → [Off] |
@@ -110,7 +110,7 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 | Português (`pt-BR`) | [docs/pt.md](docs/pt.md) | Included in `data/cameras.json` |
 | 简体中文 (`zh-Hans`) | [docs/zh-hans.md](docs/zh-hans.md) | Included in `data/cameras.json` |
 | 繁體中文 (`zh-Hant`) | [docs/zh-hant.md](docs/zh-hant.md) | Included in `data/cameras.json` |
-| Русский (`ru`) | [docs/ru.md](docs/ru.md) | Russian reference table (46 models; JSON has 10 UI langs) |
+| Русский (`ru`) | [docs/ru.md](docs/ru.md) | Included in `data/cameras.json` (`ru`) |
 
 ---
 

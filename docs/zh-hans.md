@@ -11,7 +11,7 @@
 
 | 品牌 | 型号（常见简称） | GPS 类型 | 官方蓝牙 GPS 菜单路径 | 必开设置 / 注意事项 |
 |---|---|---|---|---|
-| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
+| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］（固件 2.00+；Ver. 1.xx 为［手机连接功能］） |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | 蓝牙 GPS | `MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | 蓝牙 GPS | `MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |
 | Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | 蓝牙 GPS | `MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］` | ［Bluetooth遥控］→［关］ |

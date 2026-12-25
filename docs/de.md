@@ -11,7 +11,7 @@ Je nach Kamerageneration liegt die Bluetooth-Kopplung in einem anderen Menü (z.
 
 | Marke | Modell (Suchbegriffe) | GPS-Typ | Offizieller Bluetooth-GPS-Menüpfad | Wichtige Einstellung / Hinweis |
 |---|---|---|---|---|
-| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth-GPS (kein internes GPS) | `MENU → (Netzwerk) → [Verb./FB-Aufn.] → [Smartph.Verbindung]` | [Bluetooth-Fernbed.] → [Aus] |
+| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth-GPS (kein internes GPS) | `MENU → (Netzwerk) → [Verb./FB-Aufn.] → [Smartph.Verbindung]` | [Bluetooth-Fernbed.] → [Aus] (FW 2.00+; Ver. 1.xx: [SmartphoneVerb.]) |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth-GPS (kein internes GPS) | `MENU → (Netzwerk) → [Verb/PC-Fernb] → [Smartph.Verbindung]` | [Bluetooth-Fernbed.] → [Aus] |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | Bluetooth-GPS (kein internes GPS) | `MENU → (Netzwerk) → [Verb/PC-Fernb] → [Smartph.Verbindung]` | [Bluetooth-Fernbed.] → [Aus] |
 | Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth-GPS (kein internes GPS) | `MENU → (Netzwerk) → [Verb./FB-Aufn.] → [Smartph.Verbindung]` | [Bluetooth-Fernbed.] → [Aus] |

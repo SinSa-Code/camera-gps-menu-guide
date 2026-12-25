@@ -11,7 +11,7 @@ Cada generación de Sony, Canon y Nikon ubica el emparejamiento en un menú dist
 
 | Marca | Modelo (Alias) | Tipo de GPS | Ruta oficial del menú GPS Bluetooth | Ajuste obligatorio / Aviso |
 |---|---|---|---|---|
-| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | GPS Bluetooth | `MENU → (Red) → [Conex./t. rem.] → [Conex. smartphone]` | [M. a dist. Bluetooth] → [Desactivar] |
+| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | GPS Bluetooth | `MENU → (Red) → [Conex./t. rem.] → [Conex. smartphone]` | [M. a dist. Bluetooth] → [Desactivar] (FW 2.00+; Ver. 1.xx: [Conex. smartph.]) |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | GPS Bluetooth | `MENU → (Red) → [Conex./PC rem.] → [Conex. smartphone]` | [M. a dist. Bluetooth] → [Desactivar] |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | GPS Bluetooth | `MENU → (Red) → [Conex./PC rem.] → [Conex. smartphone]` | [M. a dist. Bluetooth] → [Desactivar] |
 | Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | GPS Bluetooth | `MENU → (Red) → [Conex./t. rem.] → [Conex. smartphone]` | [M. a dist. Bluetooth] → [Desactivar] |

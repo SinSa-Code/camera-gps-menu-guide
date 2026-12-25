@@ -11,7 +11,8 @@
     "it",
     "pt",
     "zh-hans",
-    "zh-hant"
+    "zh-hant",
+    "ru"
   ],
   "sources": {
     "Sony": "https://helpguide.sony.net/",
@@ -32,7 +33,7 @@
       ],
       "hasBuiltInGps": false,
       "menuGeneration": "sony_modern",
-      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]",
+      "keyRequirementEn": "[Bluetooth Rmt Ctrl] → [Off]; FW 2.00+ (Ver. 1.xx: [Smartphone Connect])",
       "officialMenus": {
         "en": "MENU → (Network) → [Cnct./Remote Sht.] → [Smartphone Connection]",
         "ko": "MENU → (네트워크) → [연결/원격 촬영] → [스마트폰 연결]",
@@ -43,7 +44,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -69,7 +71,8 @@
         "it": "MENU → (Rete) → [Cl./Ct. rem. PC] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig/PC Remoto] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]"
       }
     },
     {
@@ -93,7 +96,8 @@
         "it": "MENU → (Rete) → [Cl./Ct. rem. PC] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig/PC Remoto] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/电脑遥控］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/PC遙控］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]"
       }
     },
     {
@@ -119,7 +123,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -146,7 +151,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -170,7 +176,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -195,7 +202,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -218,7 +226,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -242,7 +251,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -267,7 +277,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -293,7 +304,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -316,7 +328,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -339,7 +352,8 @@
         "it": "MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]",
         "pt": "MENU → (Rede) → [Lig./Fot. rem.] → [Lig. smartphone]",
         "zh-hans": "MENU → （网络） → ［连接/遥控拍摄］ → ［智能手机连接］",
-        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］"
+        "zh-hant": "MENU → （網路） → ［連線/遙控拍攝］ → ［智慧型手機連線］",
+        "ru": "MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]"
       }
     },
     {
@@ -366,7 +380,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -390,7 +405,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -416,7 +432,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -442,7 +459,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -466,7 +484,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -490,7 +509,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -514,7 +534,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -537,7 +558,8 @@
         "it": "MENU → (Rete) → [Impostaz. Bluetooth] → [Associazione] + MENU → (Rete) → [Imp. coll. info. loc.] → [Colleg. info. località] → [Attiv.]",
         "pt": "MENU → (Rede) → [Definições Bluetooth] → [Emparelhamento] + MENU → (Rede) → [Def. lig. info. locali.] → [Lig. info. localização] → [Lig.]",
         "zh-hans": "MENU → （网络） → ［Bluetooth设置］ → ［配对］ + MENU → （网络） → ［位置信息链接设置］ → ［位置信息链接］ → ［开］",
-        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］"
+        "zh-hant": "MENU → （網路） → ［Bluetooth設定］ → ［配對］ + MENU → （網路） → ［位置資訊連結設定］ → ［位置資訊連結］ → ［開］",
+        "ru": "MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Привязка данных о местополож.] → [Вкл]"
       }
     },
     {
@@ -563,7 +585,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -589,7 +612,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -615,7 +639,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Camera Connect] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Camera Connect] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［Camera Connect］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［Camera Connect］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［Camera Connect］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Camera Connect] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -638,7 +663,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Camera Connect] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Camera Connect] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［Camera Connect］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［Camera Connect］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［Camera Connect］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Camera Connect] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -661,7 +687,8 @@
         "it": "MENU → [Funzioni wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni wireless] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funcionalidades Sem Fios] → [Conexão Wi-Fi/Bluetooth] → [Conectar ao smartphone] → [Adicionar disposit. p/ conexão] + MENU → [Funcionalidades Sem Fios] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции беспроводной связи] → [Подкл. Wi-Fi/Bluetooth] → [Подкл. к смартфону] → [Добавить устр. для подключения] + [Функции беспроводной связи] → [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -684,7 +711,8 @@
         "it": "MENU → [Funzioni wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni wireless] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funcionalidades Sem Fios] → [Conexão Wi-Fi/Bluetooth] → [Conectar ao smartphone] → [Adicionar disposit. p/ conexão] + MENU → [Funcionalidades Sem Fios] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［无线功能］选项卡 → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］ → ［添加要连接的设备］ + MENU → ［无线功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［無線功能］標籤 → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］ → ［新增要連接的裝置］ + MENU → ［無線功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции беспроводной связи] → [Подкл. Wi-Fi/Bluetooth] → [Подкл. к смартфону] → [Добавить устр. для подключения] + [Функции беспроводной связи] → [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -707,7 +735,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -730,7 +759,8 @@
         "it": "MENU → [Impostazioni (chiave)] → [Imp. comunicazione wireless] → [Connessione Wi-Fi/Bluetooth] → [Connetti a smartphone]",
         "pt": "MENU → [Configuração (chave)] → [Configs. comunicação sem fios] → [Conexão Wi-Fi/Bluetooth] → [Conectar ao smartphone]",
         "zh-hans": "MENU → ［设置（扳手）］选项卡 → ［无线通信设置］ → ［Wi-Fi/蓝牙连接］ → ［连接至智能手机］",
-        "zh-hant": "MENU → ［設定（扳手）］標籤 → ［無線通訊設定］ → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］"
+        "zh-hant": "MENU → ［設定（扳手）］標籤 → ［無線通訊設定］ → ［Wi-Fi/藍牙連線］ → ［連接至智能手機］",
+        "ru": "MENU → [Настройка (гаечный ключ)] → [Настройки беспроводной связи] → [Подкл. Wi-Fi/Bluetooth] → [Подкл. к смартфону]"
       }
     },
     {
@@ -753,7 +783,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -776,7 +807,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -799,7 +831,8 @@
         "it": "MENU → [Funzioni di comunicazione] → [Connetti a smartph.(tablet)] → [Aggiungi dispos. a cui connett.] + MENU → [Funzioni di comunicazione] → [Impostazioni dispositivo GPS] → [Selez. disp. GPS] → [Smartphone]",
         "pt": "MENU → [Funções de comunicação] → [Conect. ao smartph.(tablet)] → [Adicionar disposit. p/ conexão] + MENU → [Funções de comunicação] → [Config. do dispositivo de GPS] → [Selec. disp. GPS] → [Smartphone]",
         "zh-hans": "MENU → ［通信功能］选项卡 → ［连接至智能手机(平板电脑)］ → ［添加要连接的设备］ + MENU → ［通信功能］选项卡 → ［GPS设备设置］ → ［选择GPS设备］ → ［智能手机］",
-        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］"
+        "zh-hant": "MENU → ［通訊功能］標籤 → ［連接至智能手機（平板電腦）］ → ［新增要連接的裝置］ + MENU → ［通訊功能］標籤 → ［GPS裝置設定］ → ［選擇GPS裝置］ → ［智能手機］",
+        "ru": "MENU → [Функции связи] → [Подкл. к смартфону (планшету)] → [Добавить устр. для подключения] + [Настройки устр-ва GPS] → [Выбор устр-ва GPS] → [Смартфон]"
       }
     },
     {
@@ -822,7 +855,8 @@
         "it": "Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de rede → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню сети → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -845,7 +879,8 @@
         "it": "Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de rede → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню сети → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -870,7 +905,8 @@
         "it": "Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de rede → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню сети → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -893,7 +929,8 @@
         "it": "Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de rede → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню сети → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -917,7 +954,8 @@
         "it": "Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de rede → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню сети → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -941,7 +979,8 @@
         "it": "Menu di rete → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de rede → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "网络菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "網路選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню сети → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -965,7 +1004,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -989,7 +1029,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -1012,7 +1053,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -1035,7 +1077,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -1058,7 +1101,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -1081,7 +1125,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -1104,7 +1149,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     },
     {
@@ -1127,7 +1173,8 @@
         "it": "Menu di configurazione → [Connetti a smart device] → [Accoppiamento (Bluetooth)] → [Inizia accoppiamento] → OK",
         "pt": "Menu de configuração → [Conectar ao dispositivo inteligente] → [Emparelhamento (Bluetooth)] → [Iniciar emparelhamento] → OK",
         "zh-hans": "设定菜单 → ［连接至智能设备］ → ［配对(Bluetooth)］ → ［开始配对］ → OK",
-        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK"
+        "zh-hant": "設定選單 → ［連接至智慧型裝置］ → ［配對(Bluetooth)］ → ［開始配對］ → OK",
+        "ru": "Меню настройки (гаечный ключ) → [Подключиться к смарт-устройству] → [Сопряжение (Bluetooth)] → [Начать сопряжение] → OK"
       }
     }
   ]

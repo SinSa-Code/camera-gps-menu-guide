@@ -11,7 +11,7 @@ Ogni generazione Sony, Canon e Nikon colloca l'associazione Bluetooth in un menu
 
 | Marca | Modello (Alias) | Tipo GPS | Percorso menu GPS Bluetooth ufficiale | Impostazione richiesta / Avviso |
 |---|---|---|---|---|
-| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | GPS Bluetooth | `MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]` | [Cntrl remt Bluetooth] → [Disattiv.] |
+| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | GPS Bluetooth | `MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]` | [Cntrl remt Bluetooth] → [Disattiv.] (FW 2.00+; Ver. 1.xx: [Con. smartphone]) |
 | Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | GPS Bluetooth | `MENU → (Rete) → [Cl./Ct. rem. PC] → [Conn. smartphone]` | [Cntrl remt Bluetooth] → [Disattiv.] |
 | Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | GPS Bluetooth | `MENU → (Rete) → [Cl./Ct. rem. PC] → [Conn. smartphone]` | [Cntrl remt Bluetooth] → [Disattiv.] |
 | Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | GPS Bluetooth | `MENU → (Rete) → [Coll/Ripr. rem.] → [Conn. smartphone]` | [Cntrl remt Bluetooth] → [Disattiv.] |
