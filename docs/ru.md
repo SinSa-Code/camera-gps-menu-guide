@@ -1,25 +1,68 @@
-# GPS для камер Sony, Canon и Nikon (Русский)
+# Справочник меню Bluetooth GPS для камер Sony, Canon и Nikon (Русский)
 
-> Обновлено: 2026-12-26 · 46 камер Sony Alpha, Canon EOS R и Nikon Z.
-> Основные руководства на русском: [https://shutterpin.app/ru/](https://shutterpin.app/ru/)
-
-## Основные разделы
-
-- [GPS для камер Sony Alpha и геотегинг по Bluetooth](https://shutterpin.app/ru/sony-gps/) — Записывайте GPS-координаты в EXIF камер Sony A7 IV, A7C II, A6700, A7R V, A7 III и A6400 со смартфона или Apple Watch + GPX.
-- [GPS для камер Canon EOS R без внешнего модуля GP-E2](https://shutterpin.app/ru/canon-gps/) — Автоматический геотегинг Canon EOS R6 Mark II/III, R5 II, R8, R7, R10 и R50 по Bluetooth с iPhone, Apple Watch и Android.
-- [GPS для камер Nikon Z и альтернатива SnapBridge](https://shutterpin.app/ru/nikon-gps/) — Геотегинг по Bluetooth для Nikon Z8, Z6 III, Zf, Z50 II, Z5 II, Z6 II, Z7 II, Z5, Z30 и Zfc с определением выключения камеры.
-- [В каких камерах есть встроенный GPS (Sony, Canon, Nikon)](https://shutterpin.app/ru/which-cameras-have-gps/) — Сравнение: какие модели Sony Alpha, Canon EOS R и Nikon Z имеют встроенный GPS, а каким нужен Bluetooth-геотегинг.
-- [Запись GPX-треков и последующий геотегинг фотографий](https://shutterpin.app/ru/gpx-geotagging/) — Записывайте маршруты GPX офлайн, экспортируйте в Lightroom или ExifTool и добавляйте координаты в фото. 5 JPEG/день бесплатно.
+> Обновлено: 2026-12-25 · 46 проверенных камер Sony Alpha, Canon EOS R и Nikon Z.
+> Машиночитаемый набор данных (MIT JSON, 10 языков UI камер): [`../data/cameras.json`](../data/cameras.json)
 
 ## Встроенный GPS vs Bluetooth GPS
 
 | Линейка камер | Встроенный GPS | Как записывать координаты EXIF |
 |---|---|---|
-| Nikon Z9 · Canon EOS R1 · Canon EOS R3 | Да (встроенный GNSS/GPS) | Встроенный приемник или помощь смартфона по Bluetooth + GPX |
-| Sony Alpha (A7 IV, A7C II, A7R V, A7 V, A6700, A7 III, A6400, FX3) | Нет | Передача координат со смартфона или Apple Watch по Bluetooth |
-| Canon EOS R (R6 Mark II/III, R5, R5 II, R8, R7, R10, R50, RP) | Нет | Bluetooth GPS смартфона или внешний модуль GP-E2 |
-| Nikon Z (Z8, Z6 III, Zf, Z50 II, Z5 II, Z6 II, Z7 II, Z5, Z30, Z50, Zfc) | Нет | Подключение смартфона или Apple Watch по Bluetooth |
+| Nikon Z9 · Canon EOS R1 · Canon EOS R3 | Да (встроенный GNSS/GPS) | Встроенный приёмник или вспомогательный Bluetooth GPS со смартфона |
+| Sony Alpha (α7 IV, α7C II, α7R V, α6700, α7 III, α6400, FX3, ZV-E10) | Нет | Передача координат по Bluetooth со смартфона или Apple Watch (только Sony Alpha) |
+| Canon EOS R (R6 Mark II/III, R5, R5 Mark II, R8, R7, R10, R50, RP) | Нет | Передача координат со смартфона по Bluetooth (`Настройки устр-ва GPS → Смартфон`) или модуль GP-E2 |
+| Nikon Z (Z8, Z6 III, Zf, Z50 II, Z5 II, Z6 II, Z7 II, Z5, Z30, Z50, Zfc) | Нет | Подключение смартфона по Bluetooth (`Меню сети` или `Меню настройки`) |
+
+## Полная таблица меню (46 камер)
+
+| Бренд | Модель (частые названия) | Тип GPS | Официальный путь меню Bluetooth GPS | Обязательная настройка / нюанс |
+|---|---|---|---|---|
+| Sony | Sony α7 IV (ILCE-7M4) (Sony A7 IV, A7IV, A7M4) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7C II (ILCE-7CM2) (Sony A7C II, A7C2, A7CII) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]` | Пункт перенесён в «Удален. ПК»; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7CR (ILCE-7CR) (Sony A7CR, Alpha 7CR) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Удален. ПК] → [Подкл. к смартфону]` | Пункт перенесён в «Удален. ПК»; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7R V (ILCE-7RM5) (Sony A7R V, A7RV, A7R5) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7 V (ILCE-7M5) (Sony A7 V, A7V, A7M5) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α6700 (ILCE-6700) (Sony A6700, Alpha 6700) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony ZV-E10 II (ZV-E10M2) (Sony ZV-E10 Mark II, ZVE10 II, ZVE10M2) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony ZV-E1 (Sony ZVE1) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α1 (ILCE-1) (Sony A1, Alpha 1) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α1 II (ILCE-1M2) (Sony A1 II, A1M2, Alpha 1 II) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α9 III (ILCE-9M3) (Sony A9 III, A9III, A9M3) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony FX3 (ILME-FX3) (Sony FX3) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony FX30 (ILME-FX30) (Sony FX30) | Bluetooth GPS | `MENU → (Сеть) → [Подкл./Дист. съёмка] → [Подкл. к смартфону]` | [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7 III (ILCE-7M3) (Sony A7 III, A7III, A7M3) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7C (ILCE-7C) (Sony A7C, Alpha 7C) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7R IV (ILCE-7RM4) (Sony A7R IV, A7RIV, A7R4) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α7R III (ILCE-7RM3) (Sony A7R III, A7RIII, A7R3) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α6600 (ILCE-6600) (Sony A6600, Alpha 6600) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α6400 (ILCE-6400) (Sony A6400, Alpha 6400) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony α6100 (ILCE-6100) (Sony A6100, Alpha 6100) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Sony | Sony ZV-E10 (Sony ZVE10) | Bluetooth GPS | `MENU → (Сеть) → [Настр. Bluetooth] → [Сопряжение] + [Привязка данных о местополож.] → [Вкл]` | Обязательно включить привязку геолокации; [Дист. упр. Bluetooth] → [Выкл] |
+| Canon | Canon EOS R6 Mark III (Canon R6 Mark III, R6 Mark 3, R6 III) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R6 Mark II (Canon R6 Mark II, R6 Mark 2, R6 II) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R5 Mark II (Canon R5 Mark II, R5 Mark 2, R5 II) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону] → [Camera Connect] + [Настройки устр-ва GPS] → [Смартфон]` | Доп. шаг [Camera Connect] + выбор [Смартфон] в [Настройки устр-ва GPS] |
+| Canon | Canon EOS R1 (Canon R1) | Встроенный GNSS + BLE | `MENU → [Функции связи] → [Подкл. к смартфону] → [Camera Connect] + [Настройки устр-ва GPS] → [Смартфон]` | Доп. шаг [Camera Connect] + выбор [Смартфон] в [Настройки устр-ва GPS] |
+| Canon | Canon EOS R5 (Canon R5) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R6 (Canon R6) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R8 (Canon R8) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS RP (Canon RP) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R7 (Canon R7) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R10 (Canon R10) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Canon | Canon EOS R50 (Canon R50) | Bluetooth GPS | `MENU → [Функции связи] → [Подкл. к смартфону (планшету)] + [Настройки устр-ва GPS] → [Смартфон]` | Обязательно выбрать [Смартфон] в [Настройки устр-ва GPS]; 1 активный слот |
+| Nikon | Nikon Z8 (Nikon Z 8) | Bluetooth GPS | `Меню сети → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | [Режим полёта] → Выкл; не использовать [Пульт ML-L7] |
+| Nikon | Nikon Z9 (Nikon Z 9) | Встроенный GNSS + BLE | `Меню сети → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | [Режим полёта] → Выкл; не использовать [Пульт ML-L7] |
+| Nikon | Nikon Z6III (Nikon Z6 III, Z6 3, Z6M3) | Bluetooth GPS | `Меню сети → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | [Режим полёта] → Выкл; не использовать [Пульт ML-L7] |
+| Nikon | Nikon Zf (Nikon Z f) | Bluetooth GPS | `Меню сети → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | [Режим полёта] → Выкл; не использовать [Пульт ML-L7] |
+| Nikon | Nikon Z50 II (Nikon Z50II, Z50 2) | Bluetooth GPS | `Меню сети → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | [Режим полёта] → Выкл; не использовать [Пульт ML-L7] |
+| Nikon | Nikon Z5 II (Nikon Z5II, Z5 2) | Bluetooth GPS | `Меню сети → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | [Режим полёта] → Выкл; не использовать [Пульт ML-L7] |
+| Nikon | Nikon Z6 II (Nikon Z6II, Z6 2) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Z7 II (Nikon Z7II, Z7 2) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Z6 (Nikon Z 6) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Z7 (Nikon Z 7) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Z5 (Nikon Z 5) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Z30 (Nikon Z 30) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Z50 (Nikon Z 50) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
+| Nikon | Nikon Zfc (Nikon Z fc) | Bluetooth GPS | `Меню настройки (гаечный ключ) → [Подключиться к умному устройству] → [Сопряжение (Bluetooth)]` | Нет «Меню сети» — используйте «Меню настройки»; [Режим полёта] → Выкл |
 
 ---
 
-*Поддерживается [Sinsa Bridge](https://sinsabridge.com/), разработчиком [ShutterPin](https://shutterpin.app/ru/) (249 ₽/мес · 1 290 ₽/год (1-й год 899 ₽), 7 дней бесплатно без регистрации и автосписания · [App Store](https://apps.apple.com/app/id6798633245) · [Google Play](https://play.google.com/store/apps/details?id=cc.sinsa.shutterpin)).*
+*Лицензия: CC-BY-4.0 (документация) / MIT (`data/*.json`). Источники: [Sony](https://helpguide.sony.net/) · [Canon](https://cam.start.canon/) · [Nikon](https://onlinemanual.nikonimglib.com/). Поддерживается [Sinsa Bridge](https://sinsabridge.com/) ([ShutterPin](https://shutterpin.app/ru/)). Не аффилировано с Sony, Canon и Nikon.*
