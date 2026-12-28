@@ -136,6 +136,19 @@ Every menu string in [`data/cameras.json`](data/cameras.json) and [`data/officia
 
 ---
 
+## Free Tools, Troubleshooting & App Comparisons
+
+- **[Free Private EXIF GPS Checker (JPG, ARW, CR3, NEF, RAF — 0-byte upload)](https://shutterpin.app/en/exif-gps-checker/)** — Inspect embedded GPS coordinates, camera model, lens & firmware 100% locally in your browser ([한국어](https://shutterpin.app/ko/exif-gps-checker/) · [日本語](https://shutterpin.app/ja/exif-gps-checker/) · [Deutsch](https://shutterpin.app/de/exif-gps-checker/)).
+- **Official App GPS Disconnect Fixes**:
+  - [Sony Creators' App GPS Stops Working When Phone Locks](https://shutterpin.app/en/troubleshooting/sony-creators-app-gps-stops/)
+  - [Nikon SnapBridge GPS Not Working or Draining Battery (Z8 / Z6III / Zf)](https://shutterpin.app/en/troubleshooting/nikon-snapbridge-gps-not-working/)
+  - [Canon Camera Connect GPS Disconnects or Grayed Out (EOS R5 / R6 II / R8)](https://shutterpin.app/en/troubleshooting/canon-camera-connect-gps-not-working/)
+- **Independent Technical Comparisons**:
+  - [ShutterPin vs Geotag Alpha](https://shutterpin.app/en/vs/geotag-alpha/) · [ShutterPin vs Alpha GPS](https://shutterpin.app/en/vs/alpha-gps/) · [Geotag Photos Pro Alternative](https://shutterpin.app/en/vs/geotag-photos-pro/)
+  - [vs Sony Creators' App](https://shutterpin.app/en/vs/sony-creators-app/) · [vs Nikon SnapBridge](https://shutterpin.app/en/vs/nikon-snapbridge/) · [vs Canon Camera Connect](https://shutterpin.app/en/vs/canon-camera-connect/)
+
+---
+
 ## License & Contributions
 
 - Documentation (`README.md`, `docs/*.md`): **CC-BY-4.0**
